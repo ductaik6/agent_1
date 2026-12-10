@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0f19" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="AI Radar" />
+  <meta name="description" content="AI Daily Radar — Bản tin kỹ thuật AI hằng ngày tự động." />
+
+  <title>AI Daily Radar</title>
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img src="./icons/icon.svg" alt="AI Daily Radar" class="brand-icon" width="34" height="34" />
+        <div class="brand-text">
+          <h1>AI Daily Radar</h1>
+          <div id="status-indicator" class="status-pill status-loading" title="Trạng thái cập nhật hệ thống">
+            <span class="status-dot"></span>
+            <span id="status-text">Đang kiểm tra cập nhật...</span>
+          </div>
+        </div>
+      </div>
+
+      <button id="btn-open-settings" class="icon-btn" aria-label="Cài đặt và Thông báo" title="Cài đặt & Thông báo">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+          <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Navigation Tabs & Archive Date Picker -->
+    <section class="controls-bar" aria-label="Điều hướng bản tin">
+      <div class="view-tabs" role="tablist">
+        <button id="tab-feed" class="tab-btn active" role="tab" aria-selected="true" data-view="feed">
+          Bản tin
+        </button>
+        <button id="tab-bookmarks" class="tab-btn" role="tab" aria-selected="false" data-view="bookmarks">
+          Đã lưu <span id="bookmark-count" class="count-pill">0</span>
+        </button>
+      </div>
+
+      <div id="archive-picker-wrap" class="archive-wrap">
+        <label for="archive-select" class="sr-only">Chọn ngày bản tin</label>
+        <select id="archive-select" class="archive-select" aria-label="Chọn ngày bản tin">
+          <option value="latest">Mới nhất</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Source Filter Chips -->
+    <section id="source-filters" class="filter-chips" aria-label="Lọc theo nguồn">
+      <!-- Rendered dynamically by ui.js -->
+    </section>
+
+    <!-- Digest Meta Bar -->
+    <section id="digest-meta" class="digest-meta hidden"></section>
+
+    <!-- Cards Feed -->
+    <section id="feed-container" class="feed-list" aria-live="polite">
+      <div class="empty-state">Đang tải bản tin AI mới nhất...</div>
+    </section>
+  </main>
+
+  <!-- Settings & Web Push Modal -->
+  <div id="settings-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2 id="settings-title">Cài đặt & Thông báo đẩy</h2>
+        <button id="btn-close-settings" class="icon-btn" aria-label="Đóng">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="settings-section">
+          <h3>Thông báo đẩy (Web Push)</h3>
+          <p class="muted-text">
+            Nhận thông báo mỗi sáng khi có bản tin AI mới mà không cần Telegram hay server trả phí.
+          </p>
+
+          <button id="btn-enable-push" class="primary-btn">
+            Bật thông báo trên máy này
+          </button>
+
+          <div id="push-feedback" class="feedback-box hidden"></div>
+
+          <div id="subscription-output-wrap" class="sub-output-wrap hidden">
+            <label for="subscription-json" class="field-label">
+              PushSubscription JSON (dán vào GitHub Secret <code>PUSH_SUBSCRIPTION_JSON</code>):
+            </label>
+            <textarea id="subscription-json" class="code-textarea" rows="5" readonly></textarea>
+            <button id="btn-copy-subscription" class="secondary-btn">
+              Copy 1 chạm
+            </button>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <h3>Trạng thái Fetcher gần nhất</h3>
+          <div id="fetcher-status-list" class="fetcher-status-list">
+            <p class="muted-text">Chưa có dữ liệu trạng thái.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

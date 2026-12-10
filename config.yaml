@@ -1,0 +1,98 @@
+# ==============================================================================
+# AI Daily Radar - Cấu hình trung tâm (Config-Driven, không hardcode)
+# Toàn bộ cấu hình được validate bằng Pydantic ngay khi khởi động.
+# ==============================================================================
+
+app:
+  name: "AI Daily Radar"
+  timezone: "Asia/Ho_Chi_Minh"   # UTC+7 (cron 08:00 VN = 0 1 * * * UTC)
+  max_items_per_day: 6           # Top 5-7 mục đáng chú ý nhất mỗi ngày
+  retention_days: 90             # Tự động dọn lịch sử & seen_items cũ hơn 90 ngày
+  storage:
+    seen_items_path: "data/seen_items.json"
+    docs_data_dir: "docs/data"
+
+interests:
+  topics:
+    - "LLM"
+    - "AI Agents"
+    - "Computer Vision"
+    - "Edge AI"
+    - "RAG"
+    - "Fine-tuning"
+  priority_keywords:
+    - "open-weights"
+    - "agent"
+    - "multimodal"
+    - "quantized"
+    - "ocr"
+    - "vietnamese"
+    - "gguf"
+    - "vlm"
+    - "reasoning"
+  exclude_keywords:
+    - "tutorial"
+    - "awesome-list"
+    - "wrapper"
+    - "template"
+    - "boilerplate"
+    - "cheatsheet"
+
+quality_gate:
+  github_min_stars: 50           # Gạt repo GitHub rác dưới ngưỡng sao
+  huggingface_min_likes: 10      # Gạt model Hugging Face dưới ngưỡng likes
+  max_candidates_for_llm: 35     # Giới hạn số ứng viên gửi 1 lần vào Gemini để tiết kiệm token
+
+fetchers:
+  huggingface_models:
+    enabled: true
+    api_url: "https://huggingface.co/api/models"
+    limit: 30
+    sort: "trendingScore"
+    timeout_seconds: 20
+    retries: 3
+
+  huggingface_papers:
+    enabled: true
+    api_url: "https://huggingface.co/api/daily_papers"
+    limit: 25
+    timeout_seconds: 20
+    retries: 3
+
+  github:
+    enabled: true
+    api_url: "https://api.github.com/search/repositories"
+    lookback_hours: 72           # Repo AI mới tạo / tăng sao nhanh trong 24-72h
+    queries:
+      - "topic:llm OR topic:ai-agents OR topic:rag OR topic:computer-vision"
+      - "open-weights OR multimodal OR quantized OR fine-tuning OR ocr"
+    per_query_limit: 20
+    timeout_seconds: 20
+    retries: 3
+
+  arxiv:
+    enabled: true
+    api_url: "https://export.arxiv.org/api/query"
+    categories:
+      - "cs.AI"
+      - "cs.CL"
+      - "cs.CV"
+    max_results: 25
+    timeout_seconds: 25
+    retries: 3
+
+summarizer:
+  provider: "gemini"             # Mặc định GeminiSummarizer, tự động fallback sang KeywordFallbackSummarizer nếu lỗi
+  model: "gemini-2.5-flash"
+  prompt_path: "prompts/summarize.md"
+  temperature: 0.2
+  max_output_tokens: 4096
+  fallback_count: 5              # Số lượng tin tối thiểu xuất ra khi chạy chế độ fallback
+
+notifier:
+  enabled: true
+  provider: "webpush"
+  title_prefix: "AI Daily Radar"
+  # Để trống nếu muốn tự dùng link tương đối "./" trong Service Worker; hoặc điền URL GitHub Pages của bạn
+  app_url: ""
+  ttl_seconds: 86400

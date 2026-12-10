@@ -1,0 +1,69 @@
+name: AI Daily Radar Digest
+
+on:
+  schedule:
+    # 08:00 sáng giờ Việt Nam (UTC+7) = 01:00 UTC hằng ngày
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: ai-daily-radar-digest
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  daily-digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12 with pip cache
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run unit tests (pytest)
+        run: pytest -v
+
+      - name: Run AI Daily Radar Agent (fetch, filter, summarize, save)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python main.py --skip-notify
+
+      - name: Commit and push updated data to trigger GitHub Pages
+        id: git_push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data data/seen_items.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes to commit."
+          else
+            git commit -m "chore(radar): update daily AI digest ($(date -u +'%Y-%m-%d'))"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Wait for GitHub Pages deployment
+        if: steps.git_push.outputs.changed == 'true'
+        run: sleep 45
+
+      - name: Send Web Push notification to PWA devices
+        if: steps.git_push.outputs.changed == 'true'
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          VAPID_CLAIMS_EMAIL: ${{ secrets.VAPID_CLAIMS_EMAIL }}
+          PUSH_SUBSCRIPTION_JSON: ${{ secrets.PUSH_SUBSCRIPTION_JSON }}
+        run: python main.py --notify-only
