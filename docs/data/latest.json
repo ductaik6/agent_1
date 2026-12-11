@@ -1,119 +1,119 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T10:40:40.476895+07:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T23:07:23.378696+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "arxiv:2612.14253",
+      "id": "arxiv:2612.17347",
       "source": "arxiv",
-      "title": "Variance-Aware Sequence Policy Optimization",
-      "url": "http://arxiv.org/abs/2612.14253v1",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "url": "http://arxiv.org/abs/2612.17347v1",
       "stars_or_likes": 0,
       "item_type": "Paper",
-      "hardware_note": "Chạy được GPU cá nhân",
+      "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Eliciting complex visual reasoning capabilities in VLMs via Reinforcement Learning is uniquely challenging due to the extreme heterogeneity of multimodal prompts. Existing policy optimization algorithms such as DAPO a...",
-        "Khớp từ khóa/chủ đề ưu tiên: multimodal, vlm, reasoning."
+        "Mô tả gốc: Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning, LLM."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 15.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "multimodal",
-        "vlm",
-        "reasoning",
-        "cs.LG"
-      ],
-      "published_at": "2026-12-09T03:40:59+00:00"
-    },
-    {
-      "id": "arxiv:2612.14252",
-      "source": "arxiv",
-      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
-      "url": "http://arxiv.org/abs/2612.14252v1",
-      "stars_or_likes": 0,
-      "item_type": "Paper",
-      "hardware_note": "Chạy được GPU cá nhân",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm, reasoning."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 15.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 21.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
-        "vlm",
+        "multimodal",
         "reasoning",
         "cs.CV"
       ],
-      "published_at": "2026-12-09T03:39:53+00:00"
+      "published_at": "2026-12-10T18:59:59+00:00"
     },
     {
-      "id": "hf-paper:2612.13699",
+      "id": "hf-paper:2611.40844",
       "source": "huggingface_papers",
-      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
-      "url": "https://huggingface.co/papers/2612.13699",
-      "stars_or_likes": 22,
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "url": "https://huggingface.co/papers/2611.40844",
+      "stars_or_likes": 2,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluatio...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, LLM."
+        "Mô tả gốc: Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, su...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning, LLM."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.4): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 18.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "multimodal",
-        "LLM",
-        "multimodal large language models"
+        "reasoning",
+        "personal intelligence agents"
       ],
-      "published_at": "2026-12-07T19:00:00+00:00"
+      "published_at": "2026-11-29T19:00:00+00:00"
     },
     {
-      "id": "hf-paper:2612.13082",
-      "source": "huggingface_papers",
-      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
-      "url": "https://huggingface.co/papers/2612.13082",
-      "stars_or_likes": 20,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
+      "id": "hf-model:orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "source": "huggingface_models",
+      "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "stars_or_likes": 1435,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "APACHE-2.0",
       "summary_vi": [
-        "Mô tả gốc: Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, LLM."
+        "Mô tả gốc: Task: text-generation | Downloads: 349,429 | Tags: gguf, llama.cpp, local, qwen, qwen4, moe, reasoning, coding",
+        "Khớp từ khóa/chủ đề ưu tiên: gguf, reasoning."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.2): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
-        "agent",
+        "gguf",
         "reasoning",
-        "LLM",
-        "large language models"
+        "llama.cpp",
+        "local"
       ],
-      "published_at": "2026-12-08T19:00:00+00:00"
+      "published_at": "2026-12-04T05:56:38+00:00"
     },
     {
-      "id": "hf-paper:2612.01540",
-      "source": "huggingface_papers",
-      "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
-      "url": "https://huggingface.co/papers/2612.01540",
-      "stars_or_likes": 9,
-      "item_type": "Paper",
+      "id": "hf-model:LumineResearch/Lumine2",
+      "source": "huggingface_models",
+      "title": "LumineResearch/Lumine2",
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "stars_or_likes": 830,
+      "item_type": "Model",
       "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
+      "license": "APACHE-2.0",
       "summary_vi": [
-        "Mô tả gốc: Biomedical software can pass its tests and still produce a scientifically invalid result. Existing benchmarks offer limited coverage of this failure mode. Coding tasks drawn from public pull requests may expose soluti...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, RAG."
+        "Mô tả gốc: Task: image-text-to-text | Downloads: 9,268 | Tags: safetensors, qwen3_5, game-agent, generalist-agent, keyboard-and-mouse, multimodal, real-time, lumine2",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.9): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
-        "reasoning",
-        "RAG",
-        "multi-agent framework"
+        "multimodal",
+        "safetensors",
+        "qwen3_5"
       ],
-      "published_at": "2026-12-07T19:00:00+00:00"
+      "published_at": "2026-12-02T00:04:35+00:00"
+    },
+    {
+      "id": "github:MayorBurst81/TanStack-AI-Toolkit",
+      "source": "github",
+      "title": "MayorBurst81/TanStack-AI-Toolkit",
+      "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+      "stars_or_likes": 116,
+      "item_type": "Repo",
+      "hardware_note": "Không rõ",
+      "license": "Không rõ",
+      "summary_vi": [
+        "Mô tả gốc: TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal",
+        "ai",
+        "ai-agents"
+      ],
+      "published_at": "2026-12-09T13:14:34+00:00"
     }
   ]
 }
