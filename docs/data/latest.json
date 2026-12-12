@@ -1,109 +1,43 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T23:07:23.378696+07:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T22:24:07.915206+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "arxiv:2612.17347",
-      "source": "arxiv",
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "url": "http://arxiv.org/abs/2612.17347v1",
-      "stars_or_likes": 0,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning, LLM."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 21.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "multimodal",
-        "reasoning",
-        "cs.CV"
-      ],
-      "published_at": "2026-12-10T18:59:59+00:00"
-    },
-    {
-      "id": "hf-paper:2611.40844",
-      "source": "huggingface_papers",
-      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
-      "url": "https://huggingface.co/papers/2611.40844",
-      "stars_or_likes": 2,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, su...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning, LLM."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 18.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "multimodal",
-        "reasoning",
-        "personal intelligence agents"
-      ],
-      "published_at": "2026-11-29T19:00:00+00:00"
-    },
-    {
-      "id": "hf-model:orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "source": "huggingface_models",
-      "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "stars_or_likes": 1435,
-      "item_type": "Model",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "APACHE-2.0",
-      "summary_vi": [
-        "Mô tả gốc: Task: text-generation | Downloads: 349,429 | Tags: gguf, llama.cpp, local, qwen, qwen4, moe, reasoning, coding",
-        "Khớp từ khóa/chủ đề ưu tiên: gguf, reasoning."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.2): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "gguf",
-        "reasoning",
-        "llama.cpp",
-        "local"
-      ],
-      "published_at": "2026-12-04T05:56:38+00:00"
-    },
-    {
-      "id": "hf-model:LumineResearch/Lumine2",
-      "source": "huggingface_models",
-      "title": "LumineResearch/Lumine2",
-      "url": "https://huggingface.co/LumineResearch/Lumine2",
-      "stars_or_likes": 830,
-      "item_type": "Model",
-      "hardware_note": "Không rõ",
-      "license": "APACHE-2.0",
-      "summary_vi": [
-        "Mô tả gốc: Task: image-text-to-text | Downloads: 9,268 | Tags: safetensors, qwen3_5, game-agent, generalist-agent, keyboard-and-mouse, multimodal, real-time, lumine2",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.9): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "multimodal",
-        "safetensors",
-        "qwen3_5"
-      ],
-      "published_at": "2026-12-02T00:04:35+00:00"
-    },
-    {
-      "id": "github:MayorBurst81/TanStack-AI-Toolkit",
+      "id": "github:SaschaHeyer/model-bunker",
       "source": "github",
-      "title": "MayorBurst81/TanStack-AI-Toolkit",
-      "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+      "title": "SaschaHeyer/model-bunker",
+      "url": "https://github.com/SaschaHeyer/model-bunker",
+      "stars_or_likes": 53,
+      "item_type": "Repo",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "MIT",
+      "summary_vi": [
+        "Mô tả gốc: Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM, RAG."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.7): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "RAG",
+        "agent-skills"
+      ],
+      "published_at": "2026-12-11T08:13:25+00:00"
+    },
+    {
+      "id": "github:Manevoappraise/TanStack-AI-SDK",
+      "source": "github",
+      "title": "Manevoappraise/TanStack-AI-SDK",
+      "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
       "stars_or_likes": 116,
       "item_type": "Repo",
       "hardware_note": "Không rõ",
       "license": "Không rõ",
       "summary_vi": [
-        "Mô tả gốc: TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+        "Mô tả gốc: TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.",
         "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
       ],
       "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
@@ -114,6 +48,70 @@
         "ai-agents"
       ],
       "published_at": "2026-12-09T13:14:34+00:00"
+    },
+    {
+      "id": "hf-paper:2612.16400",
+      "source": "huggingface_papers",
+      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "url": "https://huggingface.co/papers/2612.16400",
+      "stars_or_likes": 5,
+      "item_type": "Paper",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task exe...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM, RAG."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "RAG",
+        "LLM agents"
+      ],
+      "published_at": "2026-12-09T19:00:00+00:00"
+    },
+    {
+      "id": "hf-model:Nanbeige/Nanbeige4.3-3B",
+      "source": "huggingface_models",
+      "title": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "stars_or_likes": 1179,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "APACHE-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Task: text-generation | Downloads: 8,899 | Tags: transformers, safetensors, nanbeige, text-generation, llm, agent, conversational, custom_code",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "transformers",
+        "safetensors"
+      ],
+      "published_at": "2026-12-08T01:40:01+00:00"
+    },
+    {
+      "id": "hf-paper:2612.15277",
+      "source": "huggingface_papers",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "url": "https://huggingface.co/papers/2612.15277",
+      "stars_or_likes": 5,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct ro...",
+        "Khớp từ khóa/chủ đề ưu tiên: vlm, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "vlm",
+        "reasoning"
+      ],
+      "published_at": "2026-12-08T19:00:00+00:00"
     }
   ]
 }

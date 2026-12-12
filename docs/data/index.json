@@ -1,10 +1,16 @@
 {
   "schema_version": "1.0",
   "dates": [
+    "2026-12-12",
     "2026-12-11",
     "2026-12-10"
   ],
   "archives": [
+    {
+      "date": "2026-12-12",
+      "path": "data/archive/2026-12-12.json",
+      "count": 5
+    },
     {
       "date": "2026-12-11",
       "path": "data/archive/2026-12-11.json",
