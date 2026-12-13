@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-12T22:24:07.915206+07:00",
+  "last_run": "2026-12-13T21:11:21.691084+07:00",
   "items": {
     "arxiv:2612.17347": {
       "url": "http://arxiv.org/abs/2612.17347v1",
@@ -40,6 +40,26 @@
     "hf-paper:2612.15277": {
       "url": "https://huggingface.co/papers/2612.15277",
       "seen_at": "2026-12-12T22:24:07.915206+07:00"
+    },
+    "hf-paper:2612.08451": {
+      "url": "https://huggingface.co/papers/2612.08451",
+      "seen_at": "2026-12-13T21:11:21.691084+07:00"
+    },
+    "github:51bodila/jailbreak-ai": {
+      "url": "https://github.com/51bodila/jailbreak-ai",
+      "seen_at": "2026-12-13T21:11:21.691084+07:00"
+    },
+    "hf-paper:2612.07307": {
+      "url": "https://huggingface.co/papers/2612.07307",
+      "seen_at": "2026-12-13T21:11:21.691084+07:00"
+    },
+    "hf-model:unsloth/Qwen4-35B-A3B-GGUF": {
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "seen_at": "2026-12-13T21:11:21.691084+07:00"
+    },
+    "hf-model:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "seen_at": "2026-12-13T21:11:21.691084+07:00"
     }
   }
 }

@@ -1,117 +1,115 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T22:24:07.915206+07:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T21:11:21.691084+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "github:SaschaHeyer/model-bunker",
-      "source": "github",
-      "title": "SaschaHeyer/model-bunker",
-      "url": "https://github.com/SaschaHeyer/model-bunker",
-      "stars_or_likes": 53,
-      "item_type": "Repo",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "MIT",
-      "summary_vi": [
-        "Mô tả gốc: Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM, RAG."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.7): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "LLM",
-        "RAG",
-        "agent-skills"
-      ],
-      "published_at": "2026-12-11T08:13:25+00:00"
-    },
-    {
-      "id": "github:Manevoappraise/TanStack-AI-SDK",
-      "source": "github",
-      "title": "Manevoappraise/TanStack-AI-SDK",
-      "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
-      "stars_or_likes": 116,
-      "item_type": "Repo",
+      "id": "hf-paper:2612.08451",
+      "source": "huggingface_papers",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "url": "https://huggingface.co/papers/2612.08451",
+      "stars_or_likes": 2,
+      "item_type": "Paper",
       "hardware_note": "Không rõ",
-      "license": "Không rõ",
+      "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.",
+        "Mô tả gốc: Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management mu...",
         "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "multimodal",
-        "ai",
-        "ai-agents"
+        "multimodal agents",
+        "historical visual observations"
       ],
-      "published_at": "2026-12-09T13:14:34+00:00"
+      "published_at": "2026-12-04T19:00:00+00:00"
     },
     {
-      "id": "hf-paper:2612.16400",
+      "id": "github:51bodila/jailbreak-ai",
+      "source": "github",
+      "title": "51bodila/jailbreak-ai",
+      "url": "https://github.com/51bodila/jailbreak-ai",
+      "stars_or_likes": 246,
+      "item_type": "Repo",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "AGPL-3.0",
+      "summary_vi": [
+        "Mô tả gốc: Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+        "Khớp từ khóa/chủ đề ưu tiên: gguf, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.4): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "gguf",
+        "LLM",
+        "abliteration",
+        "heretic"
+      ],
+      "published_at": "2026-12-10T20:59:15+00:00"
+    },
+    {
+      "id": "hf-paper:2612.07307",
       "source": "huggingface_papers",
-      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
-      "url": "https://huggingface.co/papers/2612.16400",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "url": "https://huggingface.co/papers/2612.07307",
       "stars_or_likes": 5,
       "item_type": "Paper",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task exe...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM, RAG."
+        "Mô tả gốc: LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
-        "LLM",
-        "RAG",
-        "LLM agents"
+        "LLM"
       ],
-      "published_at": "2026-12-09T19:00:00+00:00"
+      "published_at": "2026-12-07T19:00:00+00:00"
     },
     {
-      "id": "hf-model:Nanbeige/Nanbeige4.3-3B",
+      "id": "hf-model:unsloth/Qwen4-35B-A3B-GGUF",
       "source": "huggingface_models",
-      "title": "Nanbeige/Nanbeige4.3-3B",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "stars_or_likes": 1179,
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "stars_or_likes": 3666,
       "item_type": "Model",
       "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
       "license": "APACHE-2.0",
       "summary_vi": [
-        "Mô tả gốc: Task: text-generation | Downloads: 8,899 | Tags: transformers, safetensors, nanbeige, text-generation, llm, agent, conversational, custom_code",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+        "Mô tả gốc: Task: image-text-to-text | Downloads: 28,462,711 | Tags: gguf, unsloth, qwen, qwen4_moe, image-text-to-text, endpoints_compatible, conversational",
+        "Khớp từ khóa/chủ đề ưu tiên: gguf."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
-        "agent",
-        "LLM",
-        "transformers",
-        "safetensors"
+        "gguf",
+        "unsloth",
+        "qwen"
       ],
-      "published_at": "2026-12-08T01:40:01+00:00"
+      "published_at": "2026-12-03T04:11:31+00:00"
     },
     {
-      "id": "hf-paper:2612.15277",
-      "source": "huggingface_papers",
-      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
-      "url": "https://huggingface.co/papers/2612.15277",
-      "stars_or_likes": 5,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
+      "id": "hf-model:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "source": "huggingface_models",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "stars_or_likes": 3368,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "APACHE-2.0",
       "summary_vi": [
-        "Mô tả gốc: Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct ro...",
-        "Khớp từ khóa/chủ đề ưu tiên: vlm, reasoning."
+        "Mô tả gốc: Task: image-text-to-text | Downloads: 10,046,735 | Tags: gguf, safetensors, llama.cpp, qwen4, uncensored, abliteration, imatrix, atomic-chat",
+        "Khớp từ khóa/chủ đề ưu tiên: gguf."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
-        "vlm",
-        "reasoning"
+        "gguf",
+        "safetensors",
+        "llama.cpp"
       ],
-      "published_at": "2026-12-08T19:00:00+00:00"
+      "published_at": "2026-12-04T06:23:33+00:00"
     }
   ]
 }
