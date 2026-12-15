@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:02:32.934340+07:00",
+  "summarizer_used": "keyword_fallback",
+  "total_candidates": 35,
+  "items": [
+    {
+      "id": "hf-paper:2612.20086",
+      "source": "huggingface_papers",
+      "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
+      "url": "https://huggingface.co/papers/2612.20086",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: We introduce HighSchoolBench, a multimodal benchmark of 9,856 authentic multiple-choice and open-ended questions from 24 Grades 9--12 assessments and competitions across 11 subjects. It preserves required passages, eq...",
+        "Khớp từ khóa/chủ đề ưu tiên: multimodal, reasoning, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "multimodal",
+        "reasoning",
+        "LLM",
+        "multimodal benchmark"
+      ],
+      "published_at": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "id": "github:oil-oil/xhs-check",
+      "source": "github",
+      "title": "oil-oil/xhs-check",
+      "url": "https://github.com/oil-oil/xhs-check",
+      "stars_or_likes": 125,
+      "item_type": "Repo",
+      "hardware_note": "Không rõ",
+      "license": "MIT",
+      "summary_vi": [
+        "Mô tả gốc: 小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit skill",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, ocr."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "ocr",
+        "agent-skill",
+        "ai-creator"
+      ],
+      "published_at": "2026-12-14T12:15:17+00:00"
+    },
+    {
+      "id": "hf-paper:2612.22396",
+      "source": "huggingface_papers",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "stars_or_likes": 25,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDrea...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.4): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal"
+      ],
+      "published_at": "2026-12-13T19:00:00+00:00"
+    },
+    {
+      "id": "github:0xSero/obliterate-model",
+      "source": "github",
+      "title": "0xSero/obliterate-model",
+      "url": "https://github.com/0xSero/obliterate-model",
+      "stars_or_likes": 66,
+      "item_type": "Repo",
+      "hardware_note": "Cần server lớn",
+      "license": "MIT",
+      "summary_vi": [
+        "Mô tả gốc: Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NVFP4, MoE, Hyper-Connections, CoT, speculative decoding) with Grid-Aware quantization and watchdog HuggingFace publish...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "Python"
+      ],
+      "published_at": "2026-12-15T11:55:59+00:00"
+    },
+    {
+      "id": "hf-paper:2612.21970",
+      "source": "huggingface_papers",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "url": "https://huggingface.co/papers/2612.21970",
+      "stars_or_likes": 12,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM"
+      ],
+      "published_at": "2026-12-13T19:00:00+00:00"
+    }
+  ]
+}

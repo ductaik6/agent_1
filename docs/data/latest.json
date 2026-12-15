@@ -1,116 +1,114 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T22:19:10.731611+07:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:02:32.934340+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "hf-paper:2612.17323",
+      "id": "hf-paper:2612.20086",
       "source": "huggingface_papers",
-      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
-      "url": "https://huggingface.co/papers/2612.17323",
-      "stars_or_likes": 2,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribut...",
-        "Khớp từ khóa/chủ đề ưu tiên: vlm, reasoning."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "vlm",
-        "reasoning",
-        "video spatial reasoning",
-        "vision-language model (VLM)"
-      ],
-      "published_at": "2026-12-09T19:00:00+00:00"
-    },
-    {
-      "id": "arxiv:2612.19034",
-      "source": "arxiv",
-      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-      "url": "http://arxiv.org/abs/2612.19034v1",
+      "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
+      "url": "https://huggingface.co/papers/2612.20086",
       "stars_or_likes": 0,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabiliti...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning."
+        "Mô tả gốc: We introduce HighSchoolBench, a multimodal benchmark of 9,856 authentic multiple-choice and open-ended questions from 24 Grades 9--12 assessments and competitions across 11 subjects. It preserves required passages, eq...",
+        "Khớp từ khóa/chủ đề ưu tiên: multimodal, reasoning, LLM."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
-        "agent",
+        "multimodal",
         "reasoning",
-        "cs.RO",
-        "cs.AI"
+        "LLM",
+        "multimodal benchmark"
       ],
-      "published_at": "2026-12-11T18:59:41+00:00"
+      "published_at": "2026-12-11T19:00:00+00:00"
     },
     {
-      "id": "hf-paper:2612.18226",
+      "id": "github:oil-oil/xhs-check",
+      "source": "github",
+      "title": "oil-oil/xhs-check",
+      "url": "https://github.com/oil-oil/xhs-check",
+      "stars_or_likes": 125,
+      "item_type": "Repo",
+      "hardware_note": "Không rõ",
+      "license": "MIT",
+      "summary_vi": [
+        "Mô tả gốc: 小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit skill",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, ocr."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "ocr",
+        "agent-skill",
+        "ai-creator"
+      ],
+      "published_at": "2026-12-14T12:15:17+00:00"
+    },
+    {
+      "id": "hf-paper:2612.22396",
       "source": "huggingface_papers",
-      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-      "url": "https://huggingface.co/papers/2612.18226",
-      "stars_or_likes": 19,
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "stars_or_likes": 25,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model...",
+        "Mô tả gốc: Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDrea...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.4): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal"
+      ],
+      "published_at": "2026-12-13T19:00:00+00:00"
+    },
+    {
+      "id": "github:0xSero/obliterate-model",
+      "source": "github",
+      "title": "0xSero/obliterate-model",
+      "url": "https://github.com/0xSero/obliterate-model",
+      "stars_or_likes": 66,
+      "item_type": "Repo",
+      "hardware_note": "Cần server lớn",
+      "license": "MIT",
+      "summary_vi": [
+        "Mô tả gốc: Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NVFP4, MoE, Hyper-Connections, CoT, speculative decoding) with Grid-Aware quantization and watchdog HuggingFace publish...",
         "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "LLM",
-        "world models",
-        "large language model agents"
+        "Python"
       ],
-      "published_at": "2026-12-10T19:00:00+00:00"
+      "published_at": "2026-12-15T11:55:59+00:00"
     },
     {
-      "id": "hf-paper:2612.03355",
+      "id": "hf-paper:2612.21970",
       "source": "huggingface_papers",
-      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
-      "url": "https://huggingface.co/papers/2612.03355",
-      "stars_or_likes": 6,
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "url": "https://huggingface.co/papers/2612.21970",
+      "stars_or_likes": 12,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains u...",
+        "Mô tả gốc: Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides...",
         "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "LLM"
       ],
-      "published_at": "2026-12-01T19:00:00+00:00"
-    },
-    {
-      "id": "hf-model:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "source": "huggingface_models",
-      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "stars_or_likes": 2127,
-      "item_type": "Model",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "APACHE-2.0",
-      "summary_vi": [
-        "Mô tả gốc: Task: image-text-to-text | Downloads: 4,500,767 | Tags: gguf, gsq, rco, quantization, mixed-precision, ist-daslab, moe, qwen4",
-        "Khớp từ khóa/chủ đề ưu tiên: gguf."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "gguf",
-        "gsq",
-        "rco"
-      ],
-      "published_at": "2026-12-05T18:27:15+00:00"
+      "published_at": "2026-12-13T19:00:00+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-14T22:19:10.731611+07:00",
+  "last_run": "2026-12-16T03:02:32.934340+07:00",
   "items": {
     "arxiv:2612.17347": {
       "url": "http://arxiv.org/abs/2612.17347v1",
@@ -80,6 +80,26 @@
     "hf-model:ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "seen_at": "2026-12-14T22:19:10.731611+07:00"
+    },
+    "hf-paper:2612.20086": {
+      "url": "https://huggingface.co/papers/2612.20086",
+      "seen_at": "2026-12-16T03:02:32.934340+07:00"
+    },
+    "github:oil-oil/xhs-check": {
+      "url": "https://github.com/oil-oil/xhs-check",
+      "seen_at": "2026-12-16T03:02:32.934340+07:00"
+    },
+    "hf-paper:2612.22396": {
+      "url": "https://huggingface.co/papers/2612.22396",
+      "seen_at": "2026-12-16T03:02:32.934340+07:00"
+    },
+    "github:0xSero/obliterate-model": {
+      "url": "https://github.com/0xSero/obliterate-model",
+      "seen_at": "2026-12-16T03:02:32.934340+07:00"
+    },
+    "hf-paper:2612.21970": {
+      "url": "https://huggingface.co/papers/2612.21970",
+      "seen_at": "2026-12-16T03:02:32.934340+07:00"
     }
   }
 }
