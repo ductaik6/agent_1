@@ -1,68 +1,90 @@
 {
   "schema_version": "1.0",
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:02:32.934340+07:00",
+  "generated_at": "2026-12-16T19:06:31.159440+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "hf-paper:2612.20086",
+      "id": "hf-paper:2612.20089",
       "source": "huggingface_papers",
-      "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
-      "url": "https://huggingface.co/papers/2612.20086",
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "url": "https://huggingface.co/papers/2612.20089",
       "stars_or_likes": 0,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: We introduce HighSchoolBench, a multimodal benchmark of 9,856 authentic multiple-choice and open-ended questions from 24 Grades 9--12 assessments and competitions across 11 subjects. It preserves required passages, eq...",
-        "Khớp từ khóa/chủ đề ưu tiên: multimodal, reasoning, LLM."
+        "Mô tả gốc: When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence....",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 15.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
+        "agent",
         "multimodal",
         "reasoning",
-        "LLM",
-        "multimodal benchmark"
+        "visual reasoning"
       ],
       "published_at": "2026-12-11T19:00:00+00:00"
     },
     {
-      "id": "github:oil-oil/xhs-check",
+      "id": "hf-model:fishaudio/realtime1-mini-thinker",
+      "source": "huggingface_models",
+      "title": "fishaudio/realtime1-mini-thinker",
+      "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "stars_or_likes": 229,
+      "item_type": "Model",
+      "hardware_note": "Không rõ",
+      "license": "OTHER",
+      "summary_vi": [
+        "Mô tả gốc: Task: audio-text-to-text | Downloads: 638 | Tags: safetensors, fish_omni, fish-audio, realtime, voice-agent, audio-language-model, audio-reasoning, full-duplex",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.4): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "reasoning",
+        "safetensors",
+        "fish_omni"
+      ],
+      "published_at": "2026-12-11T07:23:18+00:00"
+    },
+    {
+      "id": "github:Valen-Team/open-skydive",
       "source": "github",
-      "title": "oil-oil/xhs-check",
-      "url": "https://github.com/oil-oil/xhs-check",
-      "stars_or_likes": 125,
+      "title": "Valen-Team/open-skydive",
+      "url": "https://github.com/Valen-Team/open-skydive",
+      "stars_or_likes": 126,
       "item_type": "Repo",
       "hardware_note": "Không rõ",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "summary_vi": [
-        "Mô tả gốc: 小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit skill",
+        "Mô tả gốc: Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
         "Khớp từ khóa/chủ đề ưu tiên: agent, ocr."
       ],
       "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "ocr",
-        "agent-skill",
-        "ai-creator"
+        "ai-agent",
+        "chatgpt"
       ],
-      "published_at": "2026-12-14T12:15:17+00:00"
+      "published_at": "2026-12-15T05:01:15+00:00"
     },
     {
-      "id": "hf-paper:2612.22396",
+      "id": "hf-paper:2612.21700",
       "source": "huggingface_papers",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "url": "https://huggingface.co/papers/2612.22396",
-      "stars_or_likes": 25,
+      "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
+      "url": "https://huggingface.co/papers/2612.21700",
+      "stars_or_likes": 6,
       "item_type": "Paper",
-      "hardware_note": "Không rõ",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDrea...",
+        "Mô tả gốc: Video understanding systems answer questions about individual videos and retrieve evidence across large collections. Learning from educational collections requires coherent, illustrated resources that connect disperse...",
         "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.4): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "multimodal"
@@ -70,45 +92,26 @@
       "published_at": "2026-12-13T19:00:00+00:00"
     },
     {
-      "id": "github:0xSero/obliterate-model",
-      "source": "github",
-      "title": "0xSero/obliterate-model",
-      "url": "https://github.com/0xSero/obliterate-model",
-      "stars_or_likes": 66,
-      "item_type": "Repo",
-      "hardware_note": "Cần server lớn",
-      "license": "MIT",
-      "summary_vi": [
-        "Mô tả gốc: Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NVFP4, MoE, Hyper-Connections, CoT, speculative decoding) with Grid-Aware quantization and watchdog HuggingFace publish...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "LLM",
-        "Python"
-      ],
-      "published_at": "2026-12-15T11:55:59+00:00"
-    },
-    {
-      "id": "hf-paper:2612.21970",
+      "id": "hf-paper:2612.24502",
       "source": "huggingface_papers",
-      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "url": "https://huggingface.co/papers/2612.21970",
-      "stars_or_likes": 12,
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "url": "https://huggingface.co/papers/2612.24502",
+      "stars_or_likes": 8,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+        "Mô tả gốc: Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce token...",
+        "Khớp từ khóa/chủ đề ưu tiên: vlm, RAG."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
-        "agent",
-        "LLM"
+        "vlm",
+        "RAG",
+        "codec-based omni VLM",
+        "offline video QA"
       ],
-      "published_at": "2026-12-13T19:00:00+00:00"
+      "published_at": "2026-12-14T19:00:00+00:00"
     }
   ]
 }
