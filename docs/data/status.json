@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "last_run": "2026-12-16T19:06:31.159440+07:00",
+  "last_run": "2026-12-17T13:54:08.964339+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
-  "overall_status": "partial",
+  "overall_status": "ok",
   "summarizer_used": "keyword_fallback",
-  "digest_date": "2026-12-16",
+  "digest_date": "2026-12-17",
   "items_published": 5,
   "candidates_after_filter": 35,
   "fetchers": [
@@ -32,9 +32,9 @@
     {
       "name": "arxiv",
       "enabled": true,
-      "status": "error",
-      "items_fetched": 0,
-      "error_message": "Client error '429 Unknown Error' for url 'https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.CV&sortBy=submittedDate&sortOrder=descending&max_results=25'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      "status": "ok",
+      "items_fetched": 25,
+      "error_message": null
     }
   ]
 }

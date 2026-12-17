@@ -1,117 +1,117 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T19:06:31.159440+07:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T13:54:08.964339+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "hf-paper:2612.20089",
+      "id": "hf-paper:2612.14252",
       "source": "huggingface_papers",
-      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
-      "url": "https://huggingface.co/papers/2612.20089",
+      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+      "url": "https://huggingface.co/papers/2612.14252",
+      "stars_or_likes": 7,
+      "item_type": "Paper",
+      "hardware_note": "Chạy được GPU cá nhân",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 15.9): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "vlm",
+        "reasoning"
+      ],
+      "published_at": "2026-12-10T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.26079",
+      "source": "huggingface_papers",
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "url": "https://huggingface.co/papers/2612.26079",
+      "stars_or_likes": 13,
+      "item_type": "Paper",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchm...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, AI Agents."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "reasoning",
+        "AI Agents",
+        "frontier AI agents"
+      ],
+      "published_at": "2026-12-15T19:00:00+00:00"
+    },
+    {
+      "id": "hf-model:LoyalAI/loyal-6gb",
+      "source": "huggingface_models",
+      "title": "LoyalAI/loyal-6gb",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "stars_or_likes": 313,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "APACHE-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Task: text-generation | Downloads: 1,856 | Tags: gguf, loyal, ternary, conversational, tool-use, reasoning, text-generation, endpoints_compatible",
+        "Khớp từ khóa/chủ đề ưu tiên: gguf, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "gguf",
+        "reasoning",
+        "loyal",
+        "ternary"
+      ],
+      "published_at": "2026-12-16T02:51:33+00:00"
+    },
+    {
+      "id": "hf-paper:2612.23105",
+      "source": "huggingface_papers",
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+      "url": "https://huggingface.co/papers/2612.23105",
+      "stars_or_likes": 1,
+      "item_type": "Paper",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "vlm",
+        "vision-language model (VLM)",
+        "vision-language-action (VLA) model"
+      ],
+      "published_at": "2026-12-13T19:00:00+00:00"
+    },
+    {
+      "id": "arxiv:2612.27166",
+      "source": "arxiv",
+      "title": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking",
+      "url": "http://arxiv.org/abs/2612.27166v1",
       "stars_or_likes": 0,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence....",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning."
+        "Mô tả gốc: Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked tokens, leading...",
+        "Khớp từ khóa/chủ đề ưu tiên: multimodal, vlm."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 15.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
-        "agent",
         "multimodal",
-        "reasoning",
-        "visual reasoning"
-      ],
-      "published_at": "2026-12-11T19:00:00+00:00"
-    },
-    {
-      "id": "hf-model:fishaudio/realtime1-mini-thinker",
-      "source": "huggingface_models",
-      "title": "fishaudio/realtime1-mini-thinker",
-      "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
-      "stars_or_likes": 229,
-      "item_type": "Model",
-      "hardware_note": "Không rõ",
-      "license": "OTHER",
-      "summary_vi": [
-        "Mô tả gốc: Task: audio-text-to-text | Downloads: 638 | Tags: safetensors, fish_omni, fish-audio, realtime, voice-agent, audio-language-model, audio-reasoning, full-duplex",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.4): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "reasoning",
-        "safetensors",
-        "fish_omni"
-      ],
-      "published_at": "2026-12-11T07:23:18+00:00"
-    },
-    {
-      "id": "github:Valen-Team/open-skydive",
-      "source": "github",
-      "title": "Valen-Team/open-skydive",
-      "url": "https://github.com/Valen-Team/open-skydive",
-      "stars_or_likes": 126,
-      "item_type": "Repo",
-      "hardware_note": "Không rõ",
-      "license": "Apache-2.0",
-      "summary_vi": [
-        "Mô tả gốc: Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, ocr."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "ocr",
-        "ai-agent",
-        "chatgpt"
-      ],
-      "published_at": "2026-12-15T05:01:15+00:00"
-    },
-    {
-      "id": "hf-paper:2612.21700",
-      "source": "huggingface_papers",
-      "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
-      "url": "https://huggingface.co/papers/2612.21700",
-      "stars_or_likes": 6,
-      "item_type": "Paper",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Video understanding systems answer questions about individual videos and retrieve evidence across large collections. Learning from educational collections requires coherent, illustrated resources that connect disperse...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "multimodal"
-      ],
-      "published_at": "2026-12-13T19:00:00+00:00"
-    },
-    {
-      "id": "hf-paper:2612.24502",
-      "source": "huggingface_papers",
-      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
-      "url": "https://huggingface.co/papers/2612.24502",
-      "stars_or_likes": 8,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce token...",
-        "Khớp từ khóa/chủ đề ưu tiên: vlm, RAG."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
         "vlm",
-        "RAG",
-        "codec-based omni VLM",
-        "offline video QA"
+        "cs.CV"
       ],
-      "published_at": "2026-12-14T19:00:00+00:00"
+      "published_at": "2026-12-16T18:42:21+00:00"
     }
   ]
 }
