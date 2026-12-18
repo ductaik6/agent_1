@@ -1,117 +1,119 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T13:54:08.964339+07:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T13:17:34.413343+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "hf-paper:2612.14252",
-      "source": "huggingface_papers",
-      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
-      "url": "https://huggingface.co/papers/2612.14252",
-      "stars_or_likes": 7,
-      "item_type": "Paper",
-      "hardware_note": "Chạy được GPU cá nhân",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm, reasoning."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 15.9): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "vlm",
-        "reasoning"
-      ],
-      "published_at": "2026-12-10T19:00:00+00:00"
-    },
-    {
-      "id": "hf-paper:2612.26079",
-      "source": "huggingface_papers",
-      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
-      "url": "https://huggingface.co/papers/2612.26079",
-      "stars_or_likes": 13,
-      "item_type": "Paper",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchm...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, AI Agents."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "reasoning",
-        "AI Agents",
-        "frontier AI agents"
-      ],
-      "published_at": "2026-12-15T19:00:00+00:00"
-    },
-    {
-      "id": "hf-model:LoyalAI/loyal-6gb",
-      "source": "huggingface_models",
-      "title": "LoyalAI/loyal-6gb",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "stars_or_likes": 313,
-      "item_type": "Model",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "APACHE-2.0",
-      "summary_vi": [
-        "Mô tả gốc: Task: text-generation | Downloads: 1,856 | Tags: gguf, loyal, ternary, conversational, tool-use, reasoning, text-generation, endpoints_compatible",
-        "Khớp từ khóa/chủ đề ưu tiên: gguf, reasoning."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "gguf",
-        "reasoning",
-        "loyal",
-        "ternary"
-      ],
-      "published_at": "2026-12-16T02:51:33+00:00"
-    },
-    {
-      "id": "hf-paper:2612.23105",
-      "source": "huggingface_papers",
-      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
-      "url": "https://huggingface.co/papers/2612.23105",
-      "stars_or_likes": 1,
-      "item_type": "Paper",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "vlm",
-        "vision-language model (VLM)",
-        "vision-language-action (VLA) model"
-      ],
-      "published_at": "2026-12-13T19:00:00+00:00"
-    },
-    {
-      "id": "arxiv:2612.27166",
+      "id": "arxiv:2612.29424",
       "source": "arxiv",
-      "title": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking",
-      "url": "http://arxiv.org/abs/2612.27166v1",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "url": "http://arxiv.org/abs/2612.29424v1",
       "stars_or_likes": 0,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked tokens, leading...",
-        "Khớp từ khóa/chủ đề ưu tiên: multimodal, vlm."
+        "Mô tả gốc: Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate vi...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, AI Agents."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
+        "agent",
         "multimodal",
-        "vlm",
-        "cs.CV"
+        "AI Agents",
+        "cs.AI"
       ],
-      "published_at": "2026-12-16T18:42:21+00:00"
+      "published_at": "2026-12-17T18:58:00+00:00"
+    },
+    {
+      "id": "hf-model:ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "source": "huggingface_models",
+      "title": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "stars_or_likes": 367,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "APACHE-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Task: text-generation | Downloads: 185,718 | Tags: gguf, llama.cpp, gemma4, voice, speech-to-speech, voice-agent, phone-call, conversational",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, gguf."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "gguf",
+        "llama.cpp",
+        "gemma4"
+      ],
+      "published_at": "2026-12-10T10:40:20+00:00"
+    },
+    {
+      "id": "hf-paper:2612.29072",
+      "source": "huggingface_papers",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "stars_or_likes": 25,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binar...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.4): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "reasoning",
+        "Robot-use agents (RUAs)",
+        "general-purpose reasoning models"
+      ],
+      "published_at": "2026-12-17T11:26:37+00:00"
+    },
+    {
+      "id": "hf-paper:2612.24235",
+      "source": "huggingface_papers",
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "url": "https://huggingface.co/papers/2612.24235",
+      "stars_or_likes": 11,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "vlm",
+        "vision-language models (VLMs)",
+        "pretrained robot policies"
+      ],
+      "published_at": "2026-12-15T06:04:56+00:00"
+    },
+    {
+      "id": "hf-paper:2612.21511",
+      "source": "huggingface_papers",
+      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+      "url": "https://huggingface.co/papers/2612.21511",
+      "stars_or_likes": 1,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect a...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "LLM-based agent",
+        "FIDA-Bench"
+      ],
+      "published_at": "2026-12-13T19:00:00+00:00"
     }
   ]
 }

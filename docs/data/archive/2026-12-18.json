@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T13:17:34.413343+07:00",
+  "summarizer_used": "keyword_fallback",
+  "total_candidates": 35,
+  "items": [
+    {
+      "id": "arxiv:2612.29424",
+      "source": "arxiv",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "url": "http://arxiv.org/abs/2612.29424v1",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate vi...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, AI Agents."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal",
+        "AI Agents",
+        "cs.AI"
+      ],
+      "published_at": "2026-12-17T18:58:00+00:00"
+    },
+    {
+      "id": "hf-model:ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "source": "huggingface_models",
+      "title": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "stars_or_likes": 367,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "APACHE-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Task: text-generation | Downloads: 185,718 | Tags: gguf, llama.cpp, gemma4, voice, speech-to-speech, voice-agent, phone-call, conversational",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, gguf."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "gguf",
+        "llama.cpp",
+        "gemma4"
+      ],
+      "published_at": "2026-12-10T10:40:20+00:00"
+    },
+    {
+      "id": "hf-paper:2612.29072",
+      "source": "huggingface_papers",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "stars_or_likes": 25,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binar...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.4): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "reasoning",
+        "Robot-use agents (RUAs)",
+        "general-purpose reasoning models"
+      ],
+      "published_at": "2026-12-17T11:26:37+00:00"
+    },
+    {
+      "id": "hf-paper:2612.24235",
+      "source": "huggingface_papers",
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "url": "https://huggingface.co/papers/2612.24235",
+      "stars_or_likes": 11,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "vlm",
+        "vision-language models (VLMs)",
+        "pretrained robot policies"
+      ],
+      "published_at": "2026-12-15T06:04:56+00:00"
+    },
+    {
+      "id": "hf-paper:2612.21511",
+      "source": "huggingface_papers",
+      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+      "url": "https://huggingface.co/papers/2612.21511",
+      "stars_or_likes": 1,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect a...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "LLM-based agent",
+        "FIDA-Bench"
+      ],
+      "published_at": "2026-12-13T19:00:00+00:00"
+    }
+  ]
+}
