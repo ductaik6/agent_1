@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T12:56:40.612652+07:00",
+  "summarizer_used": "keyword_fallback",
+  "total_candidates": 35,
+  "items": [
+    {
+      "id": "hf-paper:2612.25628",
+      "source": "huggingface_papers",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "stars_or_likes": 37,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, AI Agents."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "AI Agents"
+      ],
+      "published_at": "2026-12-14T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.29327",
+      "source": "huggingface_papers",
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "url": "https://huggingface.co/papers/2612.29327",
+      "stars_or_likes": 3,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions...",
+        "Khớp từ khóa/chủ đề ưu tiên: reasoning, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "reasoning",
+        "LLM"
+      ],
+      "published_at": "2026-12-17T13:27:25+00:00"
+    },
+    {
+      "id": "hf-paper:2612.27739",
+      "source": "huggingface_papers",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "url": "https://huggingface.co/papers/2612.27739",
+      "stars_or_likes": 1,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Loren...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, AI Agents."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "AI Agents"
+      ],
+      "published_at": "2026-12-16T20:36:40+00:00"
+    },
+    {
+      "id": "hf-model:SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "source": "huggingface_models",
+      "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "stars_or_likes": 1562,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "APACHE-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Task: image-text-to-text | Downloads: 8,330,856 | Tags: gguf, llama-cpp, abliterated, uncensored, quantization, tensor-transplant, unsloth, dynamic",
+        "Khớp từ khóa/chủ đề ưu tiên: gguf."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.2): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "gguf",
+        "llama-cpp",
+        "abliterated"
+      ],
+      "published_at": "2026-12-04T14:01:48+00:00"
+    },
+    {
+      "id": "arxiv:2612.29408",
+      "source": "arxiv",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "url": "http://arxiv.org/abs/2612.29408v1",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vi...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, Computer Vision."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "Computer Vision",
+        "cs.CV"
+      ],
+      "published_at": "2026-12-17T18:54:49+00:00"
+    }
+  ]
+}
