@@ -1,111 +1,117 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T12:56:40.612652+07:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T12:55:33.153473+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "hf-paper:2612.25628",
-      "source": "huggingface_papers",
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "url": "https://huggingface.co/papers/2612.25628",
-      "stars_or_likes": 37,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, AI Agents."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "AI Agents"
-      ],
-      "published_at": "2026-12-14T19:00:00+00:00"
-    },
-    {
-      "id": "hf-paper:2612.29327",
-      "source": "huggingface_papers",
-      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
-      "url": "https://huggingface.co/papers/2612.29327",
-      "stars_or_likes": 3,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions...",
-        "Khớp từ khóa/chủ đề ưu tiên: reasoning, LLM."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "reasoning",
-        "LLM"
-      ],
-      "published_at": "2026-12-17T13:27:25+00:00"
-    },
-    {
-      "id": "hf-paper:2612.27739",
-      "source": "huggingface_papers",
-      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
-      "url": "https://huggingface.co/papers/2612.27739",
-      "stars_or_likes": 1,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Loren...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, AI Agents."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "AI Agents"
-      ],
-      "published_at": "2026-12-16T20:36:40+00:00"
-    },
-    {
-      "id": "hf-model:SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "source": "huggingface_models",
-      "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "stars_or_likes": 1562,
-      "item_type": "Model",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "APACHE-2.0",
-      "summary_vi": [
-        "Mô tả gốc: Task: image-text-to-text | Downloads: 8,330,856 | Tags: gguf, llama-cpp, abliterated, uncensored, quantization, tensor-transplant, unsloth, dynamic",
-        "Khớp từ khóa/chủ đề ưu tiên: gguf."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.2): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "gguf",
-        "llama-cpp",
-        "abliterated"
-      ],
-      "published_at": "2026-12-04T14:01:48+00:00"
-    },
-    {
-      "id": "arxiv:2612.29408",
+      "id": "arxiv:2612.29403",
       "source": "arxiv",
-      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-      "url": "http://arxiv.org/abs/2612.29408v1",
+      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+      "url": "http://arxiv.org/abs/2612.29403v1",
       "stars_or_likes": 0,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vi...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, Computer Vision."
+        "Mô tả gốc: Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorre...",
+        "Khớp từ khóa/chủ đề ưu tiên: reasoning, RAG."
       ],
       "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
-        "agent",
-        "Computer Vision",
-        "cs.CV"
+        "reasoning",
+        "RAG",
+        "cs.AI",
+        "cs.LG"
       ],
-      "published_at": "2026-12-17T18:54:49+00:00"
+      "published_at": "2026-12-17T18:53:52+00:00"
+    },
+    {
+      "id": "hf-model:ukisai/Swift-Qwen4-35B-A3B",
+      "source": "huggingface_models",
+      "title": "ukisai/Swift-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "stars_or_likes": 774,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "APACHE-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Task: image-text-to-text | Downloads: 6,903 | Tags: transformers, safetensors, qwen4_moe, image-text-to-text, qwen4, moe, reasoning, efficient-thinking",
+        "Khớp từ khóa/chủ đề ưu tiên: reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 7.9): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "reasoning",
+        "transformers",
+        "safetensors",
+        "qwen4_moe"
+      ],
+      "published_at": "2026-12-07T18:55:29+00:00"
+    },
+    {
+      "id": "hf-model:SteelmanLabs/Dexter-1-0.8B",
+      "source": "huggingface_models",
+      "title": "SteelmanLabs/Dexter-1-0.8B",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "stars_or_likes": 673,
+      "item_type": "Model",
+      "hardware_note": "Chạy được GPU cá nhân",
+      "license": "APACHE-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Task: robotics | Downloads: 4,604 | Tags: safetensors, computer use, browser use, gui agents, vla, action, robotics, en",
+        "Khớp từ khóa/chủ đề ưu tiên: agent."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 7.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "safetensors",
+        "computer use",
+        "browser use"
+      ],
+      "published_at": "2026-12-10T13:37:26+00:00"
+    },
+    {
+      "id": "hf-model:AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "source": "huggingface_models",
+      "title": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "stars_or_likes": 608,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "MIT",
+      "summary_vi": [
+        "Mô tả gốc: Task: text-generation | Downloads: 446,872 | Tags: gguf, atomic-chat, deepseek, deepseek41, gsq, rco, uncensored, abliteration",
+        "Khớp từ khóa/chủ đề ưu tiên: gguf."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 7.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "gguf",
+        "atomic-chat",
+        "deepseek"
+      ],
+      "published_at": "2026-12-14T13:04:55+00:00"
+    },
+    {
+      "id": "hf-model:banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "source": "huggingface_models",
+      "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "stars_or_likes": 544,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "APACHE-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Task: text-generation | Downloads: 468,812 | Tags: gguf, qwen4, qwen4-35b-a3b, fable-5, coding, distilled, moe, llama.cpp",
+        "Khớp từ khóa/chủ đề ưu tiên: gguf."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 7.7): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "gguf",
+        "qwen4",
+        "qwen4-35b-a3b"
+      ],
+      "published_at": "2026-12-08T09:53:44+00:00"
     }
   ]
 }
