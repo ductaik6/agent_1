@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "last_run": "2026-12-20T12:55:33.153473+07:00",
+  "last_run": "2026-12-21T13:56:11.678328+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "overall_status": "ok",
   "summarizer_used": "keyword_fallback",
-  "digest_date": "2026-12-20",
+  "digest_date": "2026-12-21",
   "items_published": 5,
   "candidates_after_filter": 35,
   "fetchers": [

@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-20T12:55:33.153473+07:00",
+  "last_run": "2026-12-21T13:56:11.678328+07:00",
   "items": {
     "arxiv:2612.17347": {
       "url": "http://arxiv.org/abs/2612.17347v1",
@@ -200,6 +200,26 @@
     "hf-model:banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF": {
       "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "seen_at": "2026-12-20T12:55:33.153473+07:00"
+    },
+    "arxiv:2612.31362": {
+      "url": "http://arxiv.org/abs/2612.31362v1",
+      "seen_at": "2026-12-21T13:56:11.678328+07:00"
+    },
+    "hf-paper:2612.20556": {
+      "url": "https://huggingface.co/papers/2612.20556",
+      "seen_at": "2026-12-21T13:56:11.678328+07:00"
+    },
+    "hf-paper:2612.12272": {
+      "url": "https://huggingface.co/papers/2612.12272",
+      "seen_at": "2026-12-21T13:56:11.678328+07:00"
+    },
+    "hf-paper:2612.30215": {
+      "url": "https://huggingface.co/papers/2612.30215",
+      "seen_at": "2026-12-21T13:56:11.678328+07:00"
+    },
+    "arxiv:2612.31345": {
+      "url": "http://arxiv.org/abs/2612.31345v1",
+      "seen_at": "2026-12-21T13:56:11.678328+07:00"
     }
   }
 }

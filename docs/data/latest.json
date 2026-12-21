@@ -1,117 +1,118 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T12:55:33.153473+07:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T13:56:11.678328+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "arxiv:2612.29403",
+      "id": "arxiv:2612.31362",
       "source": "arxiv",
-      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
-      "url": "http://arxiv.org/abs/2612.29403v1",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "url": "http://arxiv.org/abs/2612.31362v1",
       "stars_or_likes": 0,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorre...",
-        "Khớp từ khóa/chủ đề ưu tiên: reasoning, RAG."
+        "Mô tả gốc: The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI)....",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning, Computer Vision."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "reasoning",
-        "RAG",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "published_at": "2026-12-17T18:53:52+00:00"
-    },
-    {
-      "id": "hf-model:ukisai/Swift-Qwen4-35B-A3B",
-      "source": "huggingface_models",
-      "title": "ukisai/Swift-Qwen4-35B-A3B",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "stars_or_likes": 774,
-      "item_type": "Model",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "APACHE-2.0",
-      "summary_vi": [
-        "Mô tả gốc: Task: image-text-to-text | Downloads: 6,903 | Tags: transformers, safetensors, qwen4_moe, image-text-to-text, qwen4, moe, reasoning, efficient-thinking",
-        "Khớp từ khóa/chủ đề ưu tiên: reasoning."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 7.9): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "reasoning",
-        "transformers",
-        "safetensors",
-        "qwen4_moe"
-      ],
-      "published_at": "2026-12-07T18:55:29+00:00"
-    },
-    {
-      "id": "hf-model:SteelmanLabs/Dexter-1-0.8B",
-      "source": "huggingface_models",
-      "title": "SteelmanLabs/Dexter-1-0.8B",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "stars_or_likes": 673,
-      "item_type": "Model",
-      "hardware_note": "Chạy được GPU cá nhân",
-      "license": "APACHE-2.0",
-      "summary_vi": [
-        "Mô tả gốc: Task: robotics | Downloads: 4,604 | Tags: safetensors, computer use, browser use, gui agents, vla, action, robotics, en",
-        "Khớp từ khóa/chủ đề ưu tiên: agent."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 7.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 18.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
-        "safetensors",
-        "computer use",
-        "browser use"
+        "multimodal",
+        "reasoning",
+        "cs.CV"
       ],
-      "published_at": "2026-12-10T13:37:26+00:00"
+      "published_at": "2026-12-18T18:59:52+00:00"
     },
     {
-      "id": "hf-model:AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "source": "huggingface_models",
-      "title": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "stars_or_likes": 608,
-      "item_type": "Model",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "MIT",
+      "id": "hf-paper:2612.20556",
+      "source": "huggingface_papers",
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "url": "https://huggingface.co/papers/2612.20556",
+      "stars_or_likes": 8,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Task: text-generation | Downloads: 446,872 | Tags: gguf, atomic-chat, deepseek, deepseek41, gsq, rco, uncensored, abliteration",
-        "Khớp từ khóa/chủ đề ưu tiên: gguf."
+        "Mô tả gốc: Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cau...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, LLM."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 7.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
-        "gguf",
-        "atomic-chat",
-        "deepseek"
+        "agent",
+        "reasoning",
+        "LLM"
       ],
-      "published_at": "2026-12-14T13:04:55+00:00"
+      "published_at": "2026-12-12T19:00:00+00:00"
     },
     {
-      "id": "hf-model:banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "source": "huggingface_models",
-      "title": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "stars_or_likes": 544,
-      "item_type": "Model",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "APACHE-2.0",
+      "id": "hf-paper:2612.12272",
+      "source": "huggingface_papers",
+      "title": "Demystifying Thinking With Images",
+      "url": "https://huggingface.co/papers/2612.12272",
+      "stars_or_likes": 7,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Task: text-generation | Downloads: 468,812 | Tags: gguf, qwen4, qwen4-35b-a3b, fable-5, coding, distilled, moe, llama.cpp",
-        "Khớp từ khóa/chủ đề ưu tiên: gguf."
+        "Mô tả gốc: Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fi...",
+        "Khớp từ khóa/chủ đề ưu tiên: multimodal, reasoning, Fine-tuning."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 7.7): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.9): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
-        "gguf",
-        "qwen4",
-        "qwen4-35b-a3b"
+        "multimodal",
+        "reasoning",
+        "Fine-tuning",
+        "Thinking With Images (TWI)"
       ],
-      "published_at": "2026-12-08T09:53:44+00:00"
+      "published_at": "2026-12-07T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.30215",
+      "source": "huggingface_papers",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "url": "https://huggingface.co/papers/2612.30215",
+      "stars_or_likes": 2,
+      "item_type": "Paper",
+      "hardware_note": "Chạy được GPU cá nhân",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loop...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm, Fine-tuning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "vlm",
+        "Fine-tuning",
+        "embodied AI"
+      ],
+      "published_at": "2026-12-17T19:00:00+00:00"
+    },
+    {
+      "id": "arxiv:2612.31345",
+      "source": "arxiv",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "url": "http://arxiv.org/abs/2612.31345v1",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm, Fine-tuning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "vlm",
+        "Fine-tuning",
+        "cs.RO"
+      ],
+      "published_at": "2026-12-18T18:53:37+00:00"
     }
   ]
 }
