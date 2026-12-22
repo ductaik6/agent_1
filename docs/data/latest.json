@@ -1,118 +1,119 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T13:56:11.678328+07:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T14:20:27.558561+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "arxiv:2612.31362",
-      "source": "arxiv",
-      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-      "url": "http://arxiv.org/abs/2612.31362v1",
-      "stars_or_likes": 0,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
+      "id": "github:agentex-ai/SonicDecision",
+      "source": "github",
+      "title": "agentex-ai/SonicDecision",
+      "url": "https://github.com/agentex-ai/SonicDecision",
+      "stars_or_likes": 66,
+      "item_type": "Repo",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "Custom",
       "summary_vi": [
-        "Mô tả gốc: The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI)....",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning, Computer Vision."
+        "Mô tả gốc: 🔱SonicDecision — Pure-JEPA multilingual System-1 decision routing (63.5–327.3 MiB, 85.95% acc, 87.67% OOD, 3,567 QPS, calibrated System-2 cascade, multimodal & 5-language SDKs). 纯 JEPA 多语言 System-1 决策路由模型（零自回归解码、校准级联、...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, gguf."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 18.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 16.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "multimodal",
-        "reasoning",
-        "cs.CV"
+        "gguf",
+        "decision-routing"
       ],
-      "published_at": "2026-12-18T18:59:52+00:00"
+      "published_at": "2026-12-20T04:41:25+00:00"
     },
     {
-      "id": "hf-paper:2612.20556",
+      "id": "hf-paper:2612.33569",
       "source": "huggingface_papers",
-      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
-      "url": "https://huggingface.co/papers/2612.20556",
-      "stars_or_likes": 8,
+      "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+      "url": "https://huggingface.co/papers/2612.33569",
+      "stars_or_likes": 3,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cau...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, LLM."
+        "Mô tả gốc: Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requir...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, LLM."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
-        "reasoning",
-        "LLM"
-      ],
-      "published_at": "2026-12-12T19:00:00+00:00"
-    },
-    {
-      "id": "hf-paper:2612.12272",
-      "source": "huggingface_papers",
-      "title": "Demystifying Thinking With Images",
-      "url": "https://huggingface.co/papers/2612.12272",
-      "stars_or_likes": 7,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fi...",
-        "Khớp từ khóa/chủ đề ưu tiên: multimodal, reasoning, Fine-tuning."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.9): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
         "multimodal",
-        "reasoning",
-        "Fine-tuning",
-        "Thinking With Images (TWI)"
+        "LLM",
+        "multimodal large language models"
       ],
-      "published_at": "2026-12-07T19:00:00+00:00"
+      "published_at": "2026-12-19T19:00:00+00:00"
     },
     {
-      "id": "hf-paper:2612.30215",
+      "id": "hf-paper:2612.30218",
       "source": "huggingface_papers",
-      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
-      "url": "https://huggingface.co/papers/2612.30215",
-      "stars_or_likes": 2,
-      "item_type": "Paper",
-      "hardware_note": "Chạy được GPU cá nhân",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loop...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm, Fine-tuning."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "vlm",
-        "Fine-tuning",
-        "embodied AI"
-      ],
-      "published_at": "2026-12-17T19:00:00+00:00"
-    },
-    {
-      "id": "arxiv:2612.31345",
-      "source": "arxiv",
-      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-      "url": "http://arxiv.org/abs/2612.31345v1",
+      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+      "url": "https://huggingface.co/papers/2612.30218",
       "stars_or_likes": 0,
       "item_type": "Paper",
-      "hardware_note": "Không rõ",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm, Fine-tuning."
+        "Mô tả gốc: General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm, RAG."
       ],
       "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "vlm",
-        "Fine-tuning",
-        "cs.RO"
+        "RAG",
+        "vision-language model (VLM)"
       ],
-      "published_at": "2026-12-18T18:53:37+00:00"
+      "published_at": "2026-12-17T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.33053",
+      "source": "huggingface_papers",
+      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+      "url": "https://huggingface.co/papers/2612.33053",
+      "stars_or_likes": 2,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path tow...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM, RAG."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "RAG",
+        "large language model (LLM) agents"
+      ],
+      "published_at": "2026-12-19T19:00:00+00:00"
+    },
+    {
+      "id": "github:Sudhendra/pretrain-index",
+      "source": "github",
+      "title": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "stars_or_likes": 1692,
+      "item_type": "Repo",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "Custom",
+      "summary_vi": [
+        "Mô tả gốc: Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.2): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "ai-agents",
+        "cloudflare-pages"
+      ],
+      "published_at": "2026-12-19T21:14:14+00:00"
     }
   ]
 }
