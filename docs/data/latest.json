@@ -1,119 +1,116 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:20:27.558561+07:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T13:54:52.585404+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "github:agentex-ai/SonicDecision",
-      "source": "github",
-      "title": "agentex-ai/SonicDecision",
-      "url": "https://github.com/agentex-ai/SonicDecision",
-      "stars_or_likes": 66,
-      "item_type": "Repo",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "Custom",
+      "id": "hf-paper:2612.35593",
+      "source": "huggingface_papers",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "stars_or_likes": 56,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: 🔱SonicDecision — Pure-JEPA multilingual System-1 decision routing (63.5–327.3 MiB, 85.95% acc, 87.67% OOD, 3,567 QPS, calibrated System-2 cascade, multimodal & 5-language SDKs). 纯 JEPA 多语言 System-1 决策路由模型（零自回归解码、校准级联、...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, gguf."
+        "Mô tả gốc: Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, wh...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning."
       ],
       "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 16.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "multimodal",
-        "gguf",
-        "decision-routing"
+        "reasoning"
       ],
-      "published_at": "2026-12-20T04:41:25+00:00"
+      "published_at": "2026-12-20T19:00:00+00:00"
     },
     {
-      "id": "hf-paper:2612.33569",
+      "id": "hf-paper:2612.10888",
       "source": "huggingface_papers",
-      "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
-      "url": "https://huggingface.co/papers/2612.33569",
-      "stars_or_likes": 3,
+      "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+      "url": "https://huggingface.co/papers/2612.10888",
+      "stars_or_likes": 9,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requir...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, LLM."
+        "Mô tả gốc: While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 16.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "multimodal",
-        "LLM",
-        "multimodal large language models"
+        "reasoning"
       ],
-      "published_at": "2026-12-19T19:00:00+00:00"
+      "published_at": "2026-12-20T19:00:00+00:00"
     },
     {
-      "id": "hf-paper:2612.30218",
-      "source": "huggingface_papers",
-      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
-      "url": "https://huggingface.co/papers/2612.30218",
-      "stars_or_likes": 0,
-      "item_type": "Paper",
+      "id": "github:aktor-lab/weight-xray",
+      "source": "github",
+      "title": "aktor-lab/weight-xray",
+      "url": "https://github.com/aktor-lab/weight-xray",
+      "stars_or_likes": 86,
+      "item_type": "Repo",
       "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "MIT",
+      "summary_vi": [
+        "Mô tả gốc: Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, gguf, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.9): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "gguf",
+        "LLM",
+        "ai-agents"
+      ],
+      "published_at": "2026-12-22T01:18:16+00:00"
+    },
+    {
+      "id": "hf-paper:2612.35514",
+      "source": "huggingface_papers",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "stars_or_likes": 37,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm, RAG."
+        "Mô tả gốc: We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body mo...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, RAG."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "reasoning",
+        "RAG"
+      ],
+      "published_at": "2026-12-20T19:00:00+00:00"
+    },
+    {
+      "id": "arxiv:2612.37731",
+      "source": "arxiv",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "url": "http://arxiv.org/abs/2612.37731v1",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox:...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, LLM."
       ],
       "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
-        "vlm",
-        "RAG",
-        "vision-language model (VLM)"
-      ],
-      "published_at": "2026-12-17T19:00:00+00:00"
-    },
-    {
-      "id": "hf-paper:2612.33053",
-      "source": "huggingface_papers",
-      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
-      "url": "https://huggingface.co/papers/2612.33053",
-      "stars_or_likes": 2,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path tow...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM, RAG."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
+        "reasoning",
         "LLM",
-        "RAG",
-        "large language model (LLM) agents"
+        "cs.PL"
       ],
-      "published_at": "2026-12-19T19:00:00+00:00"
-    },
-    {
-      "id": "github:Sudhendra/pretrain-index",
-      "source": "github",
-      "title": "Sudhendra/pretrain-index",
-      "url": "https://github.com/Sudhendra/pretrain-index",
-      "stars_or_likes": 1692,
-      "item_type": "Repo",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "Custom",
-      "summary_vi": [
-        "Mô tả gốc: Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.2): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "LLM",
-        "ai-agents",
-        "cloudflare-pages"
-      ],
-      "published_at": "2026-12-19T21:14:14+00:00"
+      "published_at": "2026-12-22T18:56:53+00:00"
     }
   ]
 }
