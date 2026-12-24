@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:05:07.909532+07:00",
+  "summarizer_used": "keyword_fallback",
+  "total_candidates": 35,
+  "items": [
+    {
+      "id": "github:deshmukhsheng74/koboldcpp",
+      "source": "github",
+      "title": "deshmukhsheng74/koboldcpp",
+      "url": "https://github.com/deshmukhsheng74/koboldcpp",
+      "stars_or_likes": 111,
+      "item_type": "Repo",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "Custom",
+      "summary_vi": [
+        "Mô tả gốc: Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
+        "Khớp từ khóa/chủ đề ưu tiên: quantized, gguf, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 15.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "quantized",
+        "gguf",
+        "LLM",
+        "android"
+      ],
+      "published_at": "2026-12-22T23:21:01+00:00"
+    },
+    {
+      "id": "github:rainworks1989/llama-cpp",
+      "source": "github",
+      "title": "rainworks1989/llama-cpp",
+      "url": "https://github.com/rainworks1989/llama-cpp",
+      "stars_or_likes": 106,
+      "item_type": "Repo",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "Custom",
+      "summary_vi": [
+        "Mô tả gốc: Llama.cpp is a C/C++ inference engine for running LLMs locally on CPUs and GPUs. Supports quantized GGUF models, Windows builds, and a llama-server HTTP API for chat and completions.",
+        "Khớp từ khóa/chủ đề ưu tiên: quantized, gguf, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 15.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "quantized",
+        "gguf",
+        "LLM",
+        "android"
+      ],
+      "published_at": "2026-12-22T22:16:41+00:00"
+    },
+    {
+      "id": "arxiv:2612.39676",
+      "source": "arxiv",
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "url": "http://arxiv.org/abs/2612.39676v1",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and message...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "reasoning",
+        "LLM",
+        "cs.CL"
+      ],
+      "published_at": "2026-12-23T18:26:43+00:00"
+    },
+    {
+      "id": "hf-paper:2612.37536",
+      "source": "huggingface_papers",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://huggingface.co/papers/2612.37536",
+      "stars_or_likes": 65,
+      "item_type": "Paper",
+      "hardware_note": "Chạy được GPU cá nhân",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control informati...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM, AI Agents."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "AI Agents",
+        "long-term memory systems"
+      ],
+      "published_at": "2026-12-21T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.34691",
+      "source": "huggingface_papers",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "url": "https://huggingface.co/papers/2612.34691",
+      "stars_or_likes": 27,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agen...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM, AI Agents."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.4): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "AI Agents"
+      ],
+      "published_at": "2026-12-20T19:00:00+00:00"
+    }
+  ]
+}
