@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T14:27:06.611356+07:00",
+  "summarizer_used": "keyword_fallback",
+  "total_candidates": 35,
+  "items": [
+    {
+      "id": "hf-paper:2612.41332",
+      "source": "huggingface_papers",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "url": "https://huggingface.co/papers/2612.41332",
+      "stars_or_likes": 5,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows tradit...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 18.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal",
+        "reasoning",
+        "multimodal large language models"
+      ],
+      "published_at": "2026-12-23T19:00:00+00:00"
+    },
+    {
+      "id": "arxiv:2612.41456",
+      "source": "arxiv",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "url": "http://arxiv.org/abs/2612.41456v1",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without...",
+        "Khớp từ khóa/chủ đề ưu tiên: multimodal, reasoning, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "multimodal",
+        "reasoning",
+        "LLM",
+        "cs.CV"
+      ],
+      "published_at": "2026-12-24T18:59:56+00:00"
+    },
+    {
+      "id": "github:inclusionAI/Agent-Venus",
+      "source": "github",
+      "title": "inclusionAI/Agent-Venus",
+      "url": "https://github.com/inclusionAI/Agent-Venus",
+      "stars_or_likes": 61,
+      "item_type": "Repo",
+      "hardware_note": "Cần server lớn",
+      "license": "Apache-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Agent-Venus is a family of efficient, intrinsically safe multimodal MoE agents supporting tool use, skill following, terminal coding, file operations, browser use, agentic search, and computer use.",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal",
+        "agentic-search",
+        "base-model"
+      ],
+      "published_at": "2026-12-22T08:10:09+00:00"
+    },
+    {
+      "id": "hf-paper:2612.38897",
+      "source": "huggingface_papers",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "url": "https://huggingface.co/papers/2612.38897",
+      "stars_or_likes": 19,
+      "item_type": "Paper",
+      "hardware_note": "Chạy được GPU cá nhân",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal",
+        "multimodal models",
+        "offline video understanding"
+      ],
+      "published_at": "2026-12-22T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.33738",
+      "source": "huggingface_papers",
+      "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+      "url": "https://huggingface.co/papers/2612.33738",
+      "stars_or_likes": 2,
+      "item_type": "Paper",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a singl...",
+        "Khớp từ khóa/chủ đề ưu tiên: multimodal, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "multimodal",
+        "reasoning"
+      ],
+      "published_at": "2026-12-19T19:00:00+00:00"
+    }
+  ]
+}
