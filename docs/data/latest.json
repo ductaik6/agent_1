@@ -1,116 +1,116 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T14:00:02.733926+07:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T13:52:58.859591+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "hf-model:Zyphra/ZONOS3-Small",
-      "source": "huggingface_models",
-      "title": "Zyphra/ZONOS3-Small",
-      "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
-      "stars_or_likes": 205,
-      "item_type": "Model",
+      "id": "github:SSS-Sunshine/QwenDive",
+      "source": "github",
+      "title": "SSS-Sunshine/QwenDive",
+      "url": "https://github.com/SSS-Sunshine/QwenDive",
+      "stars_or_likes": 155,
+      "item_type": "Repo",
       "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "APACHE-2.0",
+      "license": "MIT",
       "summary_vi": [
-        "Mô tả gốc: Task: any-to-any | Downloads: 50,293 | Tags: zonos3, safetensors, gguf, zonos3_small, text-to-audio, transformers, multimodal, omni",
-        "Khớp từ khóa/chủ đề ưu tiên: multimodal, gguf."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "multimodal",
-        "gguf",
-        "zonos3",
-        "safetensors"
-      ],
-      "published_at": "2026-12-17T10:29:15+00:00"
-    },
-    {
-      "id": "hf-paper:2612.41450",
-      "source": "huggingface_papers",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "stars_or_likes": 104,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and fe...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, AI Agents."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "AI Agents",
-        "recursive self-improvement",
-        "agent harnesses"
-      ],
-      "published_at": "2026-12-23T19:00:00+00:00"
-    },
-    {
-      "id": "arxiv:2612.41457",
-      "source": "arxiv",
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-      "url": "http://arxiv.org/abs/2612.41457v1",
-      "stars_or_likes": 0,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and...",
+        "Mô tả gốc: Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
         "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 10.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.2): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "multimodal",
-        "cs.CV"
+        "computer-use-agent",
+        "desktop-agent"
       ],
-      "published_at": "2026-12-24T18:59:57+00:00"
+      "published_at": "2026-12-26T10:37:48+00:00"
     },
     {
-      "id": "hf-paper:2612.41368",
-      "source": "huggingface_papers",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "url": "https://huggingface.co/papers/2612.41368",
-      "stars_or_likes": 31,
-      "item_type": "Paper",
+      "id": "github:ItIsCuthNotCup/genealogy-agent-skills",
+      "source": "github",
+      "title": "ItIsCuthNotCup/genealogy-agent-skills",
+      "url": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills",
+      "stars_or_likes": 95,
+      "item_type": "Repo",
       "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
+      "license": "Apache-2.0",
       "summary_vi": [
-        "Mô tả gốc: Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+        "Mô tả gốc: Apache-2.0 AI agent skills & stdlib CLIs for deep primary-source genealogy (US 1950 Census/PHMC OCR, Southern Italian State Archives, Ulster-Scots/PRONI, surname reverse-engineering, GPS research)",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, ocr."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
-        "LLM"
+        "ocr",
+        "Python"
       ],
-      "published_at": "2026-12-23T19:00:00+00:00"
+      "published_at": "2026-12-25T21:09:47+00:00"
     },
     {
-      "id": "hf-paper:2612.40097",
+      "id": "hf-paper:2612.41432",
       "source": "huggingface_papers",
-      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-      "url": "https://huggingface.co/papers/2612.40097",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://huggingface.co/papers/2612.41432",
       "stars_or_likes": 10,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understandin...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+        "Mô tả gốc: Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped t...",
+        "Khớp từ khóa/chủ đề ưu tiên: reasoning, LLM."
       ],
       "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
-        "agent",
+        "reasoning",
         "LLM",
-        "LLM agents",
-        "handoffs"
+        "large language models",
+        "looped transformer"
       ],
       "published_at": "2026-12-23T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.40749",
+      "source": "huggingface_papers",
+      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+      "url": "https://huggingface.co/papers/2612.40749",
+      "stars_or_likes": 8,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. H...",
+        "Khớp từ khóa/chủ đề ưu tiên: reasoning, RAG."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "reasoning",
+        "RAG"
+      ],
+      "published_at": "2026-12-23T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.37946",
+      "source": "huggingface_papers",
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "url": "https://huggingface.co/papers/2612.37946",
+      "stars_or_likes": 6,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "LLM-based multi-agent systems",
+        "prompt injection"
+      ],
+      "published_at": "2026-12-21T19:00:00+00:00"
     }
   ]
 }

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T13:52:58.859591+07:00",
+  "summarizer_used": "keyword_fallback",
+  "total_candidates": 35,
+  "items": [
+    {
+      "id": "github:SSS-Sunshine/QwenDive",
+      "source": "github",
+      "title": "SSS-Sunshine/QwenDive",
+      "url": "https://github.com/SSS-Sunshine/QwenDive",
+      "stars_or_likes": 155,
+      "item_type": "Repo",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "MIT",
+      "summary_vi": [
+        "Mô tả gốc: Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.2): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal",
+        "computer-use-agent",
+        "desktop-agent"
+      ],
+      "published_at": "2026-12-26T10:37:48+00:00"
+    },
+    {
+      "id": "github:ItIsCuthNotCup/genealogy-agent-skills",
+      "source": "github",
+      "title": "ItIsCuthNotCup/genealogy-agent-skills",
+      "url": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills",
+      "stars_or_likes": 95,
+      "item_type": "Repo",
+      "hardware_note": "Không rõ",
+      "license": "Apache-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Apache-2.0 AI agent skills & stdlib CLIs for deep primary-source genealogy (US 1950 Census/PHMC OCR, Southern Italian State Archives, Ulster-Scots/PRONI, surname reverse-engineering, GPS research)",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, ocr."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "ocr",
+        "Python"
+      ],
+      "published_at": "2026-12-25T21:09:47+00:00"
+    },
+    {
+      "id": "hf-paper:2612.41432",
+      "source": "huggingface_papers",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://huggingface.co/papers/2612.41432",
+      "stars_or_likes": 10,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped t...",
+        "Khớp từ khóa/chủ đề ưu tiên: reasoning, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "reasoning",
+        "LLM",
+        "large language models",
+        "looped transformer"
+      ],
+      "published_at": "2026-12-23T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.40749",
+      "source": "huggingface_papers",
+      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+      "url": "https://huggingface.co/papers/2612.40749",
+      "stars_or_likes": 8,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. H...",
+        "Khớp từ khóa/chủ đề ưu tiên: reasoning, RAG."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "reasoning",
+        "RAG"
+      ],
+      "published_at": "2026-12-23T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.37946",
+      "source": "huggingface_papers",
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "url": "https://huggingface.co/papers/2612.37946",
+      "stars_or_likes": 6,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "LLM",
+        "LLM-based multi-agent systems",
+        "prompt injection"
+      ],
+      "published_at": "2026-12-21T19:00:00+00:00"
+    }
+  ]
+}

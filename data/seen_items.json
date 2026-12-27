@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-26T14:00:02.733926+07:00",
+  "last_run": "2026-12-27T13:52:58.859591+07:00",
   "items": {
     "arxiv:2612.17347": {
       "url": "http://arxiv.org/abs/2612.17347v1",
@@ -320,6 +320,26 @@
     "hf-paper:2612.40097": {
       "url": "https://huggingface.co/papers/2612.40097",
       "seen_at": "2026-12-26T14:00:02.733926+07:00"
+    },
+    "github:SSS-Sunshine/QwenDive": {
+      "url": "https://github.com/SSS-Sunshine/QwenDive",
+      "seen_at": "2026-12-27T13:52:58.859591+07:00"
+    },
+    "github:ItIsCuthNotCup/genealogy-agent-skills": {
+      "url": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills",
+      "seen_at": "2026-12-27T13:52:58.859591+07:00"
+    },
+    "hf-paper:2612.41432": {
+      "url": "https://huggingface.co/papers/2612.41432",
+      "seen_at": "2026-12-27T13:52:58.859591+07:00"
+    },
+    "hf-paper:2612.40749": {
+      "url": "https://huggingface.co/papers/2612.40749",
+      "seen_at": "2026-12-27T13:52:58.859591+07:00"
+    },
+    "hf-paper:2612.37946": {
+      "url": "https://huggingface.co/papers/2612.37946",
+      "seen_at": "2026-12-27T13:52:58.859591+07:00"
     }
   }
 }
