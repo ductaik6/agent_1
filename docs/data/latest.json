@@ -1,114 +1,112 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T13:52:58.859591+07:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T14:46:09.301747+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "github:SSS-Sunshine/QwenDive",
-      "source": "github",
-      "title": "SSS-Sunshine/QwenDive",
-      "url": "https://github.com/SSS-Sunshine/QwenDive",
-      "stars_or_likes": 155,
-      "item_type": "Repo",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "MIT",
-      "summary_vi": [
-        "Mô tả gốc: Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.2): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "multimodal",
-        "computer-use-agent",
-        "desktop-agent"
-      ],
-      "published_at": "2026-12-26T10:37:48+00:00"
-    },
-    {
-      "id": "github:ItIsCuthNotCup/genealogy-agent-skills",
-      "source": "github",
-      "title": "ItIsCuthNotCup/genealogy-agent-skills",
-      "url": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills",
-      "stars_or_likes": 95,
-      "item_type": "Repo",
-      "hardware_note": "Không rõ",
-      "license": "Apache-2.0",
-      "summary_vi": [
-        "Mô tả gốc: Apache-2.0 AI agent skills & stdlib CLIs for deep primary-source genealogy (US 1950 Census/PHMC OCR, Southern Italian State Archives, Ulster-Scots/PRONI, surname reverse-engineering, GPS research)",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, ocr."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "ocr",
-        "Python"
-      ],
-      "published_at": "2026-12-25T21:09:47+00:00"
-    },
-    {
-      "id": "hf-paper:2612.41432",
+      "id": "hf-paper:2612.41456",
       "source": "huggingface_papers",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "url": "https://huggingface.co/papers/2612.41432",
-      "stars_or_likes": 10,
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "url": "https://huggingface.co/papers/2612.41456",
+      "stars_or_likes": 47,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped t...",
-        "Khớp từ khóa/chủ đề ưu tiên: reasoning, LLM."
+        "Mô tả gốc: Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without...",
+        "Khớp từ khóa/chủ đề ưu tiên: multimodal, reasoning, LLM."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.7): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
+        "multimodal",
         "reasoning",
         "LLM",
-        "large language models",
-        "looped transformer"
+        "multimodal large language models (MLLMs)"
       ],
       "published_at": "2026-12-23T19:00:00+00:00"
     },
     {
-      "id": "hf-paper:2612.40749",
+      "id": "hf-paper:2612.27098",
       "source": "huggingface_papers",
-      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-      "url": "https://huggingface.co/papers/2612.40749",
-      "stars_or_likes": 8,
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "url": "https://huggingface.co/papers/2612.27098",
+      "stars_or_likes": 4,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. H...",
-        "Khớp từ khóa/chủ đề ưu tiên: reasoning, RAG."
+        "Mô tả gốc: Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs eithe...",
+        "Khớp từ khóa/chủ đề ưu tiên: multimodal, reasoning, LLM."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.7): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
+        "multimodal",
         "reasoning",
-        "RAG"
+        "LLM"
       ],
-      "published_at": "2026-12-23T19:00:00+00:00"
+      "published_at": "2026-12-20T19:00:00+00:00"
     },
     {
-      "id": "hf-paper:2612.37946",
+      "id": "hf-paper:2612.41334",
       "source": "huggingface_papers",
-      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-      "url": "https://huggingface.co/papers/2612.37946",
-      "stars_or_likes": 6,
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "url": "https://huggingface.co/papers/2612.41334",
+      "stars_or_likes": 11,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection...",
+        "Mô tả gốc: Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across soft...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, Fine-tuning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "Fine-tuning"
+      ],
+      "published_at": "2026-12-23T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.39241",
+      "source": "huggingface_papers",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "url": "https://huggingface.co/papers/2612.39241",
+      "stars_or_likes": 11,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. E...",
         "Khớp từ khóa/chủ đề ưu tiên: agent, LLM."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.1): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "LLM",
-        "LLM-based multi-agent systems",
-        "prompt injection"
+        "large language model agents",
+        "tool calls"
+      ],
+      "published_at": "2026-12-22T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.35130",
+      "source": "huggingface_papers",
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+      "url": "https://huggingface.co/papers/2612.35130",
+      "stars_or_likes": 3,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA.\n  We introduce MetaEDA-Bench, which...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, AI Agents."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 8.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "AI Agents"
       ],
       "published_at": "2026-12-21T19:00:00+00:00"
     }
