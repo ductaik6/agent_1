@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T14:54:51.608776+07:00",
+  "summarizer_used": "keyword_fallback",
+  "total_candidates": 35,
+  "items": [
+    {
+      "id": "hf-model:oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "source": "huggingface_models",
+      "title": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "stars_or_likes": 247,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "APACHE-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Task: image-text-to-text | Downloads: 100,632 | Tags: gguf, llama.cpp, quantized, muse-glimmer, reasoning, tool-use, image-text-to-text, endpoints_compatible",
+        "Khớp từ khóa/chủ đề ưu tiên: quantized, gguf, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 17.4): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "quantized",
+        "gguf",
+        "reasoning",
+        "llama.cpp"
+      ],
+      "published_at": "2026-12-22T07:46:55+00:00"
+    },
+    {
+      "id": "arxiv:2612.44628",
+      "source": "arxiv",
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "url": "http://arxiv.org/abs/2612.44628v1",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Chạy được GPU cá nhân",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown pro...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, RAG."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "reasoning",
+        "RAG",
+        "cs.RO"
+      ],
+      "published_at": "2026-12-28T10:45:10+00:00"
+    },
+    {
+      "id": "arxiv:2612.44590",
+      "source": "arxiv",
+      "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+      "url": "http://arxiv.org/abs/2612.44590v1",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. Automatically improving these workflows remains challenging: aggregate task scores...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "reasoning",
+        "LLM",
+        "cs.AI"
+      ],
+      "published_at": "2026-12-28T10:09:54+00:00"
+    },
+    {
+      "id": "arxiv:2612.44588",
+      "source": "arxiv",
+      "title": "Easy to Call, Hard to Use Effectively: Learning How and When to Use Visual Tools in Small MLLM Agents",
+      "url": "http://arxiv.org/abs/2612.44588v1",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Multimodal large language models (MLLMs) trained with reinforcement learning with verifiable rewards on tool-using trajectories (Tool-RLVR) have become agents that call visual tools such as zooming and Python code. Sm...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal",
+        "LLM",
+        "cs.CV"
+      ],
+      "published_at": "2026-12-28T10:09:01+00:00"
+    },
+    {
+      "id": "hf-paper:2612.37545",
+      "source": "huggingface_papers",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "url": "https://huggingface.co/papers/2612.37545",
+      "stars_or_likes": 15,
+      "item_type": "Paper",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hour...",
+        "Khớp từ khóa/chủ đề ưu tiên: reasoning, Fine-tuning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.2): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "reasoning",
+        "Fine-tuning",
+        "block diffusion language model",
+        "uniform-state diffusion"
+      ],
+      "published_at": "2026-12-21T19:00:00+00:00"
+    }
+  ]
+}
