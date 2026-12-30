@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T14:39:19.971248+07:00",
+  "summarizer_used": "keyword_fallback",
+  "total_candidates": 35,
+  "items": [
+    {
+      "id": "hf-model:inclusionAI/Agent-Venus-35BA3B",
+      "source": "huggingface_models",
+      "title": "inclusionAI/Agent-Venus-35BA3B",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "stars_or_likes": 348,
+      "item_type": "Model",
+      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
+      "license": "APACHE-2.0",
+      "summary_vi": [
+        "Mô tả gốc: Task: image-text-to-text | Downloads: 7,776 | Tags: transformers, safetensors, qwen4_moe, image-text-to-text, agent, agent-venus, multimodal, reasoning",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 17.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal",
+        "reasoning",
+        "transformers"
+      ],
+      "published_at": "2026-12-22T08:24:24+00:00"
+    },
+    {
+      "id": "hf-paper:2612.45377",
+      "source": "huggingface_papers",
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.45377",
+      "stars_or_likes": 3,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action mod...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 15.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "vlm",
+        "reasoning"
+      ],
+      "published_at": "2026-12-27T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.46308",
+      "source": "huggingface_papers",
+      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+      "url": "https://huggingface.co/papers/2612.46308",
+      "stars_or_likes": 1,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 15.3): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "vlm",
+        "reasoning",
+        "vision-language model"
+      ],
+      "published_at": "2026-12-28T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.44245",
+      "source": "huggingface_papers",
+      "title": "When Agents Can Rewrite Model Weights",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "stars_or_likes": 53,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previous...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.7): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "reasoning",
+        "LLM"
+      ],
+      "published_at": "2026-12-27T19:00:00+00:00"
+    },
+    {
+      "id": "arxiv:2612.47121",
+      "source": "arxiv",
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "url": "http://arxiv.org/abs/2612.47121v1",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, ocr, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "ocr",
+        "LLM",
+        "cs.LG"
+      ],
+      "published_at": "2026-12-29T18:27:29+00:00"
+    }
+  ]
+}
