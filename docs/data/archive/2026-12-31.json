@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T14:43:47.414338+07:00",
+  "summarizer_used": "keyword_fallback",
+  "total_candidates": 35,
+  "items": [
+    {
+      "id": "hf-paper:2612.48731",
+      "source": "huggingface_papers",
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "url": "https://huggingface.co/papers/2612.48731",
+      "stars_or_likes": 10,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily bu...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal, LLM."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal",
+        "LLM"
+      ],
+      "published_at": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.44628",
+      "source": "huggingface_papers",
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.44628",
+      "stars_or_likes": 9,
+      "item_type": "Paper",
+      "hardware_note": "Chạy được GPU cá nhân",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown pro...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, reasoning, RAG."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 14.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "reasoning",
+        "RAG",
+        "robot-use agents"
+      ],
+      "published_at": "2026-12-27T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.47164",
+      "source": "huggingface_papers",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://huggingface.co/papers/2612.47164",
+      "stars_or_likes": 60,
+      "item_type": "Paper",
+      "hardware_note": "Chạy được GPU cá nhân",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-1...",
+        "Khớp từ khóa/chủ đề ưu tiên: vlm, reasoning."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.8): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "vlm",
+        "reasoning",
+        "vision-language models",
+        "robot control VLMs"
+      ],
+      "published_at": "2026-12-28T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.48994",
+      "source": "huggingface_papers",
+      "title": "Omni Agents' Last Exam",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "stars_or_likes": 49,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows rema...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.7): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "multimodal"
+      ],
+      "published_at": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.48898",
+      "source": "huggingface_papers",
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "url": "https://huggingface.co/papers/2612.48898",
+      "stars_or_likes": 0,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of v...",
+        "Khớp từ khóa/chủ đề ưu tiên: vlm, Computer Vision, RAG."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "vlm",
+        "Computer Vision",
+        "RAG"
+      ],
+      "published_at": "2026-12-29T19:00:00+00:00"
+    }
+  ]
+}
