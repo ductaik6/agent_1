@@ -1,117 +1,114 @@
 {
   "schema_version": "1.0",
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T14:53:36.009695+07:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:33:00.707486+07:00",
   "summarizer_used": "keyword_fallback",
   "total_candidates": 35,
   "items": [
     {
-      "id": "github:sunmodza/picgrep",
-      "source": "github",
-      "title": "sunmodza/picgrep",
-      "url": "https://github.com/sunmodza/picgrep",
-      "stars_or_likes": 334,
-      "item_type": "Repo",
+      "id": "hf-paper:2609.37656",
+      "source": "huggingface_papers",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "stars_or_likes": 2,
+      "item_type": "Paper",
       "hardware_note": "Không rõ",
-      "license": "MIT",
+      "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, ocr, AI Agents."
+        "Mô tả gốc: Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an...",
+        "Khớp từ khóa/chủ đề ưu tiên: multimodal, vlm, reasoning."
       ],
       "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 15.5): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
-        "agent",
-        "ocr",
-        "AI Agents",
-        "agent-skills"
-      ],
-      "published_at": "2026-12-29T18:36:56+00:00"
-    },
-    {
-      "id": "arxiv:2612.51117",
-      "source": "arxiv",
-      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
-      "url": "http://arxiv.org/abs/2612.51117v1",
-      "stars_or_likes": 0,
-      "item_type": "Paper",
-      "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even whe...",
-        "Khớp từ khóa/chủ đề ưu tiên: multimodal, reasoning, LLM."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 13.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
         "multimodal",
+        "vlm",
         "reasoning",
-        "LLM",
-        "cs.CL"
-      ],
-      "published_at": "2026-12-31T18:41:19+00:00"
-    },
-    {
-      "id": "hf-paper:2612.49042",
-      "source": "huggingface_papers",
-      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "url": "https://huggingface.co/papers/2612.49042",
-      "stars_or_likes": 0,
-      "item_type": "Paper",
-      "hardware_note": "Không rõ",
-      "license": "arXiv / Open Access",
-      "summary_vi": [
-        "Mô tả gốc: AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its fa...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, LLM, AI Agents."
-      ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
-      "tags": [
-        "agent",
-        "LLM",
-        "AI Agents",
-        "large language models"
+        "large vision-language models (LVLMs)"
       ],
       "published_at": "2026-12-29T19:00:00+00:00"
     },
     {
-      "id": "arxiv:2612.51042",
-      "source": "arxiv",
-      "title": "Peacodec: Automatic Compressor Discovery with AI",
-      "url": "http://arxiv.org/abs/2612.51042v1",
-      "stars_or_likes": 0,
-      "item_type": "Paper",
+      "id": "hf-model:pewdsiepie/Ajax-9B-GGUF",
+      "source": "huggingface_models",
+      "title": "pewdsiepie/Ajax-9B-GGUF",
+      "url": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF",
+      "stars_or_likes": 365,
+      "item_type": "Model",
       "hardware_note": "Nhẹ / chạy được GPU cá nhân hoặc CPU",
-      "license": "arXiv / Open Access",
+      "license": "APACHE-2.0",
       "summary_vi": [
-        "Mô tả gốc: Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically...",
-        "Khớp từ khóa/chủ đề ưu tiên: agent, AI Agents, RAG."
+        "Mô tả gốc: Downloads: 574 | Tags: gguf, safetensors, agent, tool-use",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, gguf."
       ],
-      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 12.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
-        "AI Agents",
-        "RAG",
-        "cs.AI"
+        "gguf",
+        "safetensors"
       ],
-      "published_at": "2026-12-31T18:08:57+00:00"
+      "published_at": "2026-12-29T20:47:17+00:00"
     },
     {
-      "id": "hf-paper:2612.39124",
+      "id": "hf-paper:2612.48539",
       "source": "huggingface_papers",
-      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
-      "url": "https://huggingface.co/papers/2612.39124",
-      "stars_or_likes": 8,
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "stars_or_likes": 35,
       "item_type": "Paper",
       "hardware_note": "Không rõ",
       "license": "arXiv / Open Access",
       "summary_vi": [
-        "Mô tả gốc: Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require tra...",
+        "Mô tả gốc: Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geome...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, vlm."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.6): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "vlm",
+        "vision-language models (VLMs)",
+        "open-weight VLMs"
+      ],
+      "published_at": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.48314",
+      "source": "huggingface_papers",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "stars_or_likes": 9,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in syn...",
         "Khớp từ khóa/chủ đề ưu tiên: agent, multimodal."
       ],
       "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 11.0): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
       "tags": [
         "agent",
         "multimodal",
-        "pretraining",
-        "mid-training"
+        "multimodal large language models",
+        "omni-modality"
+      ],
+      "published_at": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "id": "hf-paper:2612.39189",
+      "source": "huggingface_papers",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "stars_or_likes": 47,
+      "item_type": "Paper",
+      "hardware_note": "Không rõ",
+      "license": "arXiv / Open Access",
+      "summary_vi": [
+        "Mô tả gốc: While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better...",
+        "Khớp từ khóa/chủ đề ưu tiên: agent, AI Agents."
+      ],
+      "why_it_matters": "Chế độ dự phòng (Keyword Fallback, điểm 9.7): được chọn tự động vì khớp cấu hình quan tâm của bạn.",
+      "tags": [
+        "agent",
+        "AI Agents"
       ],
       "published_at": "2026-12-22T19:00:00+00:00"
     }

@@ -1,5 +1,5 @@
 {
-  "last_run": "2027-01-01T14:53:36.009695+07:00",
+  "last_run": "2027-01-02T14:33:00.707486+07:00",
   "items": {
     "arxiv:2612.17347": {
       "url": "http://arxiv.org/abs/2612.17347v1",
@@ -440,6 +440,26 @@
     "hf-paper:2612.39124": {
       "url": "https://huggingface.co/papers/2612.39124",
       "seen_at": "2027-01-01T14:53:36.009695+07:00"
+    },
+    "hf-paper:2609.37656": {
+      "url": "https://huggingface.co/papers/2609.37656",
+      "seen_at": "2027-01-02T14:33:00.707486+07:00"
+    },
+    "hf-model:pewdsiepie/Ajax-9B-GGUF": {
+      "url": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF",
+      "seen_at": "2027-01-02T14:33:00.707486+07:00"
+    },
+    "hf-paper:2612.48539": {
+      "url": "https://huggingface.co/papers/2612.48539",
+      "seen_at": "2027-01-02T14:33:00.707486+07:00"
+    },
+    "hf-paper:2612.48314": {
+      "url": "https://huggingface.co/papers/2612.48314",
+      "seen_at": "2027-01-02T14:33:00.707486+07:00"
+    },
+    "hf-paper:2612.39189": {
+      "url": "https://huggingface.co/papers/2612.39189",
+      "seen_at": "2027-01-02T14:33:00.707486+07:00"
     }
   }
 }
